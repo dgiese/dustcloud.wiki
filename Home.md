@@ -20,7 +20,7 @@ We may provide a list of MD5 checksums of all files inside the image, so you can
 No, dustcloud requires the symmetric key (e.g. extracted from /mnt/default/device.conf) to decrypt the AES connection to the cloud. The same key is used to encrypt the forwarded messages to the cloud.
 Note: I personally think that Xiaomis approach of device's unique AES key solves a lot of cloud problems: authentication, integrity and confidentiality.
 ### Will you publish rooting methods for other devices?
-For current rooted device take a look at the [device list](https://github.com/dgiese/dustcloud/blob/master/devices.md).
+For current rooted device take a look at the [device list](https://github.com/dgiese/dustcloud/wiki/Supported-Devices).
 
 It is also a good idea to subscribe to the [dustcloud-documentation repo](https://github.com/dgiese/dustcloud-documentation)
 
