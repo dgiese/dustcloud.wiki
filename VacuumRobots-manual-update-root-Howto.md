@@ -76,3 +76,26 @@ export LANG=en_US.UTF-8```
 	* Check status with command from 4)
 	* Wait 10 minutes until you hear the startup chime of the robot. You should hear the english voice now.
 1. If update is complete: try ssh access on 192.168.8.1 with user root. Make sure you use your ssh private key corresponding to the one in the authorized_keys file
+
+### Instructions on Ubuntu
+These instructions were tested on Ubuntu 14.04 and 17.10.
+#### Create the firmware image
+1. Install the required packages: `sudo apt-get install ccrypt git wget`
+1. Create a working directory: `mkdir dc && cd dc`
+1. Download the dustcloud repository: `git clone https://github.com/dgiese/dustcloud.git`
+1. Download the firmware image and language data: `wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001228.pkg; wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg`
+1. Copy your public SSH key to the working directory: `cp ~/.ssh/id_rsa.pub .`
+   * if you don't have SSH keys yet, refer to [this guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) to create them.
+1. Run the image builder: `sudo ./dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh -f v11_001228.pkg -k id_rsa.pub`
+1. After the build has succeeded, you are ready to upload the firmware to your vacuum.
+
+#### Upload the firmware image
+This assumes we are still in the working directory from the building step.
+1. Install the required packages: `sudo apt-get install python3 python3-pip`
+1. Create a virtual env for our python packages: `python3 -m venv .venv`
+1. Enter the virtual env: `. .venv/bin/activate`
+1. Install wheel so the other packages can be installed successfully: `pip install wheel`
+1. Install python-miio for communicating with the vacuum: `pip install python-miio`
+1. Now press the wifi button on your vacuum and join the wifi created by it ('roborock-vacuum-s5_XXXXXXXX' or similar).
+1. Use the flasher script to upload the new firmware: `python dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -f output/v11_001228.pkg`
+1. The update takes several minutes. After the upload is complete, the robot explains that it is now going to install an upgrade and restarts when it is complete. Once the robot has successfully restarted, you can connect to it via SSH.
