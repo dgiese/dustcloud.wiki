@@ -1,6 +1,6 @@
 Welcome to the dustcloud wiki!
 
-You can find a step-by-step guide how to wirelessly root your vacuum robot [here](https://github.com/dgiese/dustcloud/blob/master/devices/xiaomi.vacuum/UPDATE-howto.md).
+You can find a step-by-step guide how to wirelessly root your vacuum robot [here](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto).
 
 ## FAQ
 ### Can you hack all Xiaomi vacuum cleaners or other devices connected to the internet?
