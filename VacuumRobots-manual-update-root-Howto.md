@@ -54,7 +54,7 @@ export LANG=en_US.UTF-8```
 	* follow [these instructions](https://docs.j7k6.org/mount-ext4-macos/).
 	* `brew install ext4fuse`
 	* The first time you'll mount an ext4 fs with fuse, it will prompt you to allow the extension (at least on High Sierra). Allow and retry the script, otherwise you'll need to use a Linux VM
-1. execute `xiaomi.vacuum.gen1/firmwarebuilder/imagebuilder.sh` with a version number. The version number must be the same as the fw image you've copied to the folder. e.g. `./imagebuilder.sh 003094`
+1. execute `xiaomi.vacuum/firmwarebuilder/imagebuilder.sh` with a version number. The version number must be the same as the fw image you've copied to the folder. e.g. `./imagebuilder.sh 003094`
 1. note the returned MD5 sum. You can see the md5 sum also in the output folder under v11_xxxxxx.md5
 1. execute `pipenv shell` from the repo root folder to enable support for python-miio
 1. Put vacuum robot in unprovisioned mode (Reset Wifi by pressing Power and Dock button for a few seconds until you hear "resetting WiFi")
