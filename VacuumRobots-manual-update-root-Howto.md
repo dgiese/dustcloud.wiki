@@ -36,6 +36,8 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 
 
 ### Instructions on Mac OS
+These instructions used to work with Mac OS High Sierra. However, it seems as if the images created aren't compatible anymore and cause the robot to revert to the currently installed image. See issue [#83](https://github.com/dgiese/dustcloud/issues/83). The instructions are left as is at it may be working with older Mac OS.
+
 1. Install [homebrew package manager](https://brew.sh/)
 1. Install python3: `brew install python3`
 1. Install a python3 package manager like [pipenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/): `python3 -m pip install --user pipenv`
