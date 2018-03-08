@@ -1,5 +1,5 @@
 ## Hint:
-There is a automatic tool to do the rooting and flashing. See [flasher.py](dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py) in `devices/xiaomi.vacuum/firmwarebuilder`. Details can be found in the [PR#47](https://github.com/dgiese/dustcloud/pull/47)
+There is a automatic tool for flashing. See [flasher.py](dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py) in `devices/xiaomi.vacuum/firmwarebuilder`. Details can be found in the [PR#47](https://github.com/dgiese/dustcloud/pull/47)
 
 ## Warning:
 Do not flash Gen2 firmware to Gen1, and vice versa!
