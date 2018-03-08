@@ -18,4 +18,4 @@ CMD="create_ap -c $channel -n wlan0 -g 192.168.8.1 $ssid_ap YourWPApassword --da
 Then your unprovisioned vacuum has a protected Wifi and you are still able to connect (if you do not lose the password).
 ### Is there a risk that Xiaomi do a force update and disable the root?
 Technically there is, but i do not believe so. In any case you can disable updates (yours and Xiaomi's) by renaming the ccrypt command. 
-See [disable-UPDATES.md](https://github.com/dgiese/dustcloud/blob/master/devices/xiaomi.vacuum/disable-UPDATES.md) for additional information. 
+See [VacuumRobots-disableUpdates](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates) for additional information. 
