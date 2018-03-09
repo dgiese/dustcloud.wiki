@@ -79,10 +79,12 @@ export LANG=en_US.UTF-8```
 	* Wait 10 minutes until you hear the startup chime of the robot. You should hear the english voice now.
 1. If update is complete: try ssh access on 192.168.8.1 with user root. Make sure you use your ssh private key corresponding to the one in the authorized_keys file
 
-### Instructions on Ubuntu
-These instructions were tested on Ubuntu 14.04 and 17.10.
+### Instructions on Linux
+These instructions were tested on Ubuntu 14.04 and 17.10 and Fedora 27. 
 #### Create the firmware image
-1. Install the required packages: `sudo apt-get install ccrypt git wget`
+1. Install the required packages: 
+Ubuntu: `sudo apt-get install ccrypt git wget`
+Fedora: `sudo dnf install ccrypt git wget`
 1. Create a working directory: `mkdir dc && cd dc`
 1. Download the dustcloud repository: `git clone https://github.com/dgiese/dustcloud.git`
 1. Download the firmware image and language data: `wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001228.pkg; wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg`
