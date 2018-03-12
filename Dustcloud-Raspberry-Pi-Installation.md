@@ -28,7 +28,7 @@
 
 ### #replace the 123.123.123.123 with your own external ip address
 * sed -i -e 's/pymysql.connect("localhost","dustcloud","","dustcloud")/pymysql.connect("localhost","dustcloud","dustcloudpw","dustcloud")/g' server.py
-* sed -i -e 's/myCloudserverIP = "10.0.0.1"/myCloudserverIP = "123.123.123.123"/g' server.py
+* sed -i -e 's/my_cloudserver_ip = "10.0.0.1"/my_cloudserver_ip = "123.123.123.123"/g' server.py
 
 ### #create a folder for the server.py and the startscript
 * chmod +x server.sh
