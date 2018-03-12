@@ -1,5 +1,6 @@
 ### #First of all you need to add the repo for php5 jessie, stretch dosen't support php5 anymore.
 * echo 'deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi' >> /etc/apt/sources.list
+* apt-get update && apt-get upgrade -y
 
 ### #You'll be asked to set a root password for mySQL
 * apt-get install apache2 php5 php5-mysqlnd mysql-server python3 python3-pip git
