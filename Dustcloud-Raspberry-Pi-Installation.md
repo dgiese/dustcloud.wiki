@@ -14,7 +14,7 @@
 
 ### #If you set a password, you'll need to append "-p" to the mysql commands
 * mysql -e "CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustcloudpw';"
-* mysql -e "GRANT USAGE ON *.* TO 'dustcloud'@'localhost';"
+* mysql -e "GRANT USAGE ON \*.\* TO 'dustcloud'@'localhost';"
 * mysql -e "CREATE DATABASE IF NOT EXISTS \`dustcloud\`;"
 * mysql -e "GRANT ALL PRIVILEGES ON \`dustcloud\`.* TO 'dustcloud'@'localhost';"
 * cat dustcloud.sql | mysql dustcloud
