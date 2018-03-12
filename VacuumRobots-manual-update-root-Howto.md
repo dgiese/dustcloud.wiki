@@ -45,7 +45,10 @@ Ubuntu: `sudo apt-get install ccrypt git wget`
 Fedora: `sudo dnf install ccrypt git wget`
 1. Create a working directory: `mkdir dc && cd dc`
 1. Download the dustcloud repository: `git clone https://github.com/dgiese/dustcloud.git`
-1. Download the firmware image and language data: `wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001228.pkg; wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg`
+1. Download the firmware image and language data:
+   * For Xiaomi Gen 2 download the latest `.pkg` from here: <https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/>
+   * For Xiaomi Gen 1 download the latest `.pkg` from here: <https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen1/original/encrypted/>
+   * For both Xiaomi: `wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg`
 1. Copy your public SSH key to the working directory: `cp ~/.ssh/id_rsa.pub .`
    * if you don't have SSH keys yet, refer to [this guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) to create them.
 1. Run the image builder: `sudo ./dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh -f v11_001228.pkg -k id_rsa.pub`
