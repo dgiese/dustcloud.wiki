@@ -34,6 +34,7 @@
 * chmod +x server.sh
 * mkdir /dustcloud
 * cp server.* /dustcloud/
+* cp build_map.py /dustcloud/
 
 ### #allow python3 to create sockets in restricted range
 * setcap CAP_NET_BIND_SERVICE=+eip /usr/bin/python3.5
