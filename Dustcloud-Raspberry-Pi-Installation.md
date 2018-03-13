@@ -8,7 +8,7 @@
 ### #Set the default port for apache to 81
 * sed -i -e 's/Listen 80/Listen 81/g' /etc/apache2/ports.conf
 * sed -i -e 's/:80>/:81>/g' /etc/apache2/sites-enabled/000-default.conf
-* pip3 install pymysql python-miio
+* pip3 install pymysql python-miio pillow
 * git clone --depth=1 https://github.com/dgiese/dustcloud.git
 * cd dustcloud/dustcloud
 
