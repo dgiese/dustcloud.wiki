@@ -1,4 +1,4 @@
-### #First of all you need to add the repo for php5 jessie, stretch dosen't support php5 anymore.
+### #First of all you need to add the repo for php5 jessie, stretch doesn't support php5 anymore.
 * echo 'deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi' >> /etc/apt/sources.list
 * apt-get update && apt-get upgrade -y
 
@@ -13,7 +13,7 @@
 * cd dustcloud/dustcloud
 
 ### #If you set a password, you'll need to append "-p" to the mysql commands
-* mysql -e "CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustcloudpw';"
+* mysql -e "CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustclosudpw';"
 * mysql -e "GRANT USAGE ON \*.\* TO 'dustcloud'@'localhost';"
 * mysql -e "CREATE DATABASE IF NOT EXISTS \`dustcloud\`;"
 * mysql -e "GRANT ALL PRIVILEGES ON \`dustcloud\`.* TO 'dustcloud'@'localhost';"
