@@ -1,9 +1,13 @@
-### #First of all you need to add the repo for php5 jessie, stretch doesn't support php5 anymore.
+Tested on RASPBIAN STRETCH WITH DESKTOP https://www.raspberrypi.org/downloads/raspbian/
+
+### Dustloud works with php7. Php5 is no longer available in Rasbpbian Stretch. If you still want to use php5, you can use the following instructions. Otherwise skip this step. 
+
+First of all you need to add the repo for php5 jessie, stretch doesn't support php5 anymore.
 * echo 'deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi' >> /etc/apt/sources.list
 * apt-get update && apt-get upgrade -y
 
-### #You may be asked to set a root password for mySQL
-* apt-get install apache2 php5 php5-mysqlnd mysql-server python3 python3-pip git
+### #You may be asked to set a root password for mySQL  (on stretch you are not)
+* apt-get install apache2 php php5-mysqlnd mysql-server python3 python3-pip git
 
 ### #Set the default port for apache to 81
 * sed -i -e 's/Listen 80/Listen 81/g' /etc/apache2/ports.conf
