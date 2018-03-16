@@ -3,7 +3,10 @@ You do not need to host the dustcloud on a public IP. You can just use any publi
 
 Example: my_cloudserver_ip = "130.83.47.181"  # this is a Server of the TU Darmstadt, content does not matter
 
-Execute on vacuum: iptables -t nat -A OUTPUT -p tcp --dport 80 -d 130.83.47.181 -j DNAT --to-destination 192.168.xx.yy:80
+Execute on vacuum: 
+
+`iptables -t nat -A OUTPUT -p tcp --dport 80 -d 130.83.47.181 -j DNAT --to-destination 192.168.xx.yy:80`
+`iptables -t nat -A OUTPUT -p udp --dport 8053 -d 130.83.47.181 -j DNAT --to-destination 192.168.xx.yy:8053`
 
 where xx.yy is the IP of your local instance (can technically run on a raspberry pi).
 
