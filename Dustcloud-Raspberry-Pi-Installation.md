@@ -44,6 +44,6 @@ First of all you need to add the repo for php5 jessie, stretch doesn't support p
 
 ### Method 1: allow python3 to create sockets in restricted range
 * setcap CAP_NET_BIND_SERVICE=+eip /usr/bin/python3.5
-### Method 2: do a iptables port redirection for port 80 to 5080
-* iptables -t nat -A OUTPUT -o lo -p tcp --dport 80 -j REDIRECT --to-port 5080
+### Method 2: do a iptables port redirection for port 80 to 5080 (need to run server.py with -sport 5080)
+* iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 5080
 
