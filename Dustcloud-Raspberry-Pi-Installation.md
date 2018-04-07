@@ -40,5 +40,10 @@ First of all you need to add the repo for php5 jessie, stretch doesn't support p
 * cp server.* /dustcloud/
 * cp build_map.py /dustcloud/
 
-### #allow python3 to create sockets in restricted range
+* a2enmod rewrite
+
+### Method 1: allow python3 to create sockets in restricted range
 * setcap CAP_NET_BIND_SERVICE=+eip /usr/bin/python3.5
+### Method 2: do a iptables port redirection for port 80 to 5080
+* iptables -t nat -A OUTPUT -o lo -p tcp --dport 80 -j REDIRECT --to-port 5080
+
