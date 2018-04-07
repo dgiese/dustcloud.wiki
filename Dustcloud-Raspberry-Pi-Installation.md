@@ -17,10 +17,10 @@ First of all you need to add the repo for php5 jessie, stretch doesn't support p
 * cd dustcloud/dustcloud
 
 ### #If you set a password, you'll need to append "-p" to the mysql commands
-* mysql -e "CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustclosudpw';"
+* mysql -e "CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustcloudpw';"
 * mysql -e "GRANT USAGE ON \*.\* TO 'dustcloud'@'localhost';"
-* mysql -e "CREATE DATABASE IF NOT EXISTS \`dustcloud\`;"
-* mysql -e "GRANT ALL PRIVILEGES ON \`dustcloud\`.* TO 'dustcloud'@'localhost';"
+* mysql -e "CREATE DATABASE IF NOT EXISTS dustcloud;"
+* mysql -e "GRANT ALL PRIVILEGES ON dustcloud.* TO 'dustcloud'@'localhost';"
 * cat dustcloud.sql | mysql dustcloud
 
 ### #create a page on your apache server (accessible as "your_ip_or_domainname:81/dustcloud"
