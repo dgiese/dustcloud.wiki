@@ -56,7 +56,7 @@ Fedora: `sudo dnf install ccrypt git wget`
 
 #### Upload the firmware image
 This assumes we are still in the working directory from the building step.
-1. Install the required packages: `sudo apt-get install python3 python3-pip python3-venv`
+1. Install the required packages: `sudo apt-get install python3 python3-pip python3-venv python3-dev`
 1. Create a virtual env for our python packages: `python3 -m venv .venv`
 1. Enter the virtual env: `. .venv/bin/activate`
 1. Install wheel so the other packages can be installed successfully: `pip install wheel`
