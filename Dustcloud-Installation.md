@@ -25,7 +25,6 @@ where xx.yy is the IP of your local instance and the port number on which server
 - Webserver with PHP
 - Python3
 - python-miio
-- composer
 
 ## Installation (Server)
 
@@ -42,16 +41,15 @@ where xx.yy is the IP of your local instance and the port number on which server
 
   > my_cloudserver_ip = "10.0.0.1"
 
-6. rename www/conf.sample.php to conf.php
-7. php composer.phar install in www
-8. set DB credentials in www/conf.php
-9. add your device to the database
+6. rename www/config.php.dist to config.php
+7. set DB credentials in www/config.php
+8. add your device to the database
 
   minimal required information: DID (integer), enckey (16 Byte String) (you find both in /mnt/default/device.conf)
   
   open index.php and click on new device.
   
-10. change entries for ot.io.mi.com + ott.io.mi.com in /etc/hosts on vacuum robot to your "my_cloudserver_ip" (see point #5)
+9. change entries for ot.io.mi.com + ott.io.mi.com in /etc/hosts on vacuum robot to your "my_cloudserver_ip" (see point #5)
 
 ## Install commands for Raspberry Pi
 
