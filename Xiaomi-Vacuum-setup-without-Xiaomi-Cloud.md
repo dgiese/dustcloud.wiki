@@ -5,13 +5,19 @@ It is possible to fully set up and control your Xiaomi Vacuum without ever using
 In short:
 1. Root your device using [this guide](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto).
 2. Prevent internet connectivity using iptables/hosts file/firewall rules
-3. Connect the Xiaomi Vacuum to your own wifi `mirobo --ip=192.168.8.1 --token=mytoken configure_wifi mySSID myPASSWD`
+3. Connect the Xiaomi Vacuum to your own wifi:
+```
+$ mirobo --ip=192.168.8.1 --token=initial_token configure_wifi mySSID myPASSWD
+```
 
-After this, your device will generate a new token. If all went well, you can still connect to your device using SSH. The new token can be obtained by running on the vacuum:
+After this, your device will generate a new token `new_token` to be used instead of  `initial_token`. If all went well, you can still connect to your device using SSH. The new token can be obtained by running on the vacuum:
 ```
 $ printf $(cat /mnt/data/miio/device.token) | xxd -p
 ```
 
-Now comes the semi-unknown part. We're not supersure if with the new token, the vacuum accepts commands immediately. If it doesn't, reboot the device (using the `reboot` command over SSH). After rebooting, try connecting to the device again (using your new token!) with `mirobo --ip=robo_ip --token=my_token status`
+Now comes the semi-unknown part. We're not supersure if with the new token, the vacuum accepts commands immediately. If it doesn't, reboot the device (using the `reboot` command over SSH). After rebooting, try connecting to the device again (using your new token!) with:
+```
+$ mirobo --ip=robo_ip --token=new_token status
+```
 
 If it's still not responding, try every hour or so. We're not sure what causes this lack or response, but so far it started working after some time and/or a reboot.
