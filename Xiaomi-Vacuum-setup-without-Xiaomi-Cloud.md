@@ -7,7 +7,10 @@ In short:
 2. Prevent internet connectivity using iptables/hosts file/firewall rules
 3. Connect the Xiaomi Vacuum to your own wifi `mirobo --ip=192.168.8.1 --token=mytoken configure_wifi mySSID myPASSWD`
 
-After this, your device will generate a new token. If all went well, you can still connect to your device using SSH. The new token can be obtained with `printf $(cat /mnt/data/miio/device.token) | xxd -p`
+After this, your device will generate a new token. If all went well, you can still connect to your device using SSH. The new token can be obtained by running on the vacuum:
+```
+$ printf $(cat /mnt/data/miio/device.token) | xxd -p
+```
 
 Now comes the semi-unknown part. We're not supersure if with the new token, the vacuum accepts commands immediately. If it doesn't, reboot the device (using the `reboot` command over SSH). After rebooting, try connecting to the device again (using your new token!) with `mirobo --ip=robo_ip --token=my_token status`
 
