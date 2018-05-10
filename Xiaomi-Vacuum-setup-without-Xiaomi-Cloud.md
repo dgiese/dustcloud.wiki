@@ -1,0 +1,14 @@
+**This page is work in progress**
+***
+It is possible to fully set up and control your Xiaomi Vacuum without ever using the Xiaomi app or allow connectivity through the cloud. Using this guide, you'll be able to control your vacuum using Python-miio, or a home automation implementation such as Home-Assistant.
+
+In short:
+1. Root your device using [this guide](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto).
+2. Prevent internet connectivity using iptables/hosts file/firewall rules
+3. Connect the Xiaomi Vacuum to your own wifi `mirobo --ip=192.168.8.1 --token=mytoken configure_wifi mySSID myPASSWD`
+
+After this, your device will generate a new token. If all went well, you can still connect to your device using SSH. The new token can be obtained with `printf $(cat /mnt/data/miio/device.token) | xxd -p`
+
+Now comes the semi-unknown part. We're not supersure if with the new token, the vacuum accepts commands immediately. If it doesn't, reboot the device (using the `reboot` command over SSH). After rebooting, try connecting to the device again (using your new token!) with `mirobo --ip=robo_ip --token=my_token status`
+
+If it's still not responding, try every hour or so. We're not sure what causes this lack or response, but so far it started working after some time and/or a reboot.
