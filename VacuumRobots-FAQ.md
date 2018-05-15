@@ -20,7 +20,7 @@ Then your unprovisioned vacuum has a protected Wifi and you are still able to co
 Technically there is, but i do not believe so. In any case you can disable updates (yours and Xiaomi's) by renaming the ccrypt command. 
 See [VacuumRobots-disableUpdates](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates) for additional information. 
 
-### Configure WLAN an throu SSH
+### Configure WLAN via SSH
 Connect via the open WLAN AP of the robot an execute the follow commands:
 ```
 echo ssid=\"WLAN_SSID\" > /mnt/data/miio/wifi.conf
