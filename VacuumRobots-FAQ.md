@@ -19,3 +19,14 @@ Then your unprovisioned vacuum has a protected Wifi and you are still able to co
 ### Is there a risk that Xiaomi do a force update and disable the root?
 Technically there is, but i do not believe so. In any case you can disable updates (yours and Xiaomi's) by renaming the ccrypt command. 
 See [VacuumRobots-disableUpdates](https://github.com/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates) for additional information. 
+
+### Configure WLAN an throu SSH
+Connect via the open WLAN AP of the robot an execute the follow commands:
+```
+echo ssid=\"WLAN_SSID\" > /mnt/data/miio/wifi.conf
+echo psk=\"password\" >> /mnt/data/miio/wifi.conf
+echo key_mgmt="WPA" >> /mnt/data/miio/wifi.conf
+echo uid=1234567890 >> /mnt/data/miio/wifi.conf
+echo 1234567890 > /mnt/data/miio/device.uid
+echo "" > /mnt/data/miio/device.country
+```
