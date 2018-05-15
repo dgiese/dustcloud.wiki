@@ -1,7 +1,7 @@
 # Extract cleaning maps
-1. Copy the ```robot.db``` from you Xiaomi ```/mnt/data/rockrobo/robot.db``` some wehr to your computer.
+1. Copy the ```robot.db``` from you Xiaomi ```/mnt/data/rockrobo/robot.db``` somewhere to your computer.
 2. Run ```python3 extractor.py -f robot.db -o /<outputpath> -c```
-3. The extracted maps are now in your outpu folder and be opened with FasteStone Image Viewer or IrfanView
+3. The extracted maps are now in your outpu folder and can be opened with FasteStone Image Viewer or IrfanView
 
 # Live Map
 1. Edit ```server.sh``` and add the ```--enable-live-map``` option to the ```server.py```
