@@ -5,10 +5,10 @@
    * [Installation](/dgiese/dustcloud/wiki/Dustcloud-Installation)
    * [Raspberry Pi](/dgiese/dustcloud/wiki/Dustcloud-Raspberry-Pi-Installation)
    * [Supported Devices](/dgiese/dustcloud/wiki/Supported-Devices)
-   * [Live Map](dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
+   * [Live Map](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
 * VacuumRobots
    * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
    * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
    * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
-   * [Extract Maps](dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
+   * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
