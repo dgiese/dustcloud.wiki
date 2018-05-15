@@ -3,7 +3,8 @@
     * [FAQ](/dgiese/dustcloud/wiki#faq)
 * Dustcloud
    * [Installation](/dgiese/dustcloud/wiki/Dustcloud-Installation)
-   * [Raspberry Pi](/dgiese/dustcloud/wiki/Dustcloud-Raspberry-Pi-Installation)
+       * [Raspberry Pi](/dgiese/dustcloud/wiki/Dustcloud-Raspberry-Pi-Installation)
+       * [Docker](/JackGruber/docker_dustcloud)
    * [Supported Devices](/dgiese/dustcloud/wiki/Supported-Devices)
    * [Live Map](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
 * VacuumRobots
