@@ -7,7 +7,7 @@
        * [Docker](/JackGruber/docker_dustcloud)
    * [Supported Devices](/dgiese/dustcloud/wiki/Supported-Devices)
    * [Live Map](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
-* VacuumRobots
+* Vacuum Robots
    * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
    * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
    * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
