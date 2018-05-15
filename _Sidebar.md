@@ -1,6 +1,7 @@
 **Navigation**
 * [Home](/dgiese/dustcloud/wiki)
     * [FAQ](/dgiese/dustcloud/wiki#faq)
+* [Documentation](/dgiese/dustcloud-documentation)
 * Dustcloud
    * [Installation](/dgiese/dustcloud/wiki/Dustcloud-Installation)
        * [Raspberry Pi](/dgiese/dustcloud/wiki/Dustcloud-Raspberry-Pi-Installation)
