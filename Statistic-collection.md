@@ -9,3 +9,4 @@ If you are using Flole's App, you can simply agree to share the following inform
 * Firmware version: With this information we can get an impression about the used versions in the wild. This might be especially interesting to develop rooting methods.
 
 We will never collect the Token or the Cloudkey (which we can't anyway).
+If you have questions, you can write me (Dennis) a mail.
