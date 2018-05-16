@@ -1,0 +1,2 @@
+To get a better impression about the distribution of different Xiaomi devices, we would like to collect some statistics.
+You can help us to focus on devices which are widely used. Also we can create assumtions about the total number of devices of a particular model.
