@@ -1,6 +1,7 @@
 **Navigation**
 * [Home](/dgiese/dustcloud/wiki)
     * [FAQ](/dgiese/dustcloud/wiki#faq)
+    * [Statistic collection](/dgiese/dustcloud/wiki/Statistic-collection)
 * [Documentation](/dgiese/dustcloud-documentation)
 * Dustcloud
    * [Installation](/dgiese/dustcloud/wiki/Dustcloud-Installation)
