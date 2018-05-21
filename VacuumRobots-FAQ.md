@@ -30,3 +30,15 @@ echo uid=1234567890 >> /mnt/data/miio/wifi.conf
 echo 1234567890 > /mnt/data/miio/device.uid
 echo "" > /mnt/data/miio/device.country
 ```
+
+### Get device token
+
+Discover token with mirobo
+```
+mirobo discover --handshake true
+```
+
+Read out the token on the robot via SSH
+```
+printf $(cat /mnt/data/miio/device.token) | xxd -p
+```
