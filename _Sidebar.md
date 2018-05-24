@@ -12,6 +12,7 @@
    * [Supported Devices](/dgiese/dustcloud/wiki/Supported-Devices)
    * [Live Map](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
 * Vacuum Robots
+   * [Factory Reset](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Robots-Factory-Reset)
    * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
    * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
    * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
