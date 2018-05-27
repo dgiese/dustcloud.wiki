@@ -4,7 +4,7 @@ Example: my_cloudserver_ip = "130.83.47.181"  # this is a Server of the TU Darms
 
 point your vacuum via /ets/hosts to your my_cloudserver_ip
 
-**/ets/hosts**
+**/etc/hosts**
 ```
 0.0.0.0 awsbj0-files.fds.api.xiaomi.com
 0.0.0.0 awsbj0.fds.api.xiaomi.com
