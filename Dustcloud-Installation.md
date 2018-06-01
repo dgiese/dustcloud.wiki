@@ -6,6 +6,7 @@ See [Preparations on the Vacuum Robots](https://github.com/dgiese/dustcloud/wiki
 - Webserver with PHP
 - Python3
 - python-miio
+- composer (Dependency Manager for PHP)
 
 ## Installation (Server)
 
@@ -22,9 +23,11 @@ See [Preparations on the Vacuum Robots](https://github.com/dgiese/dustcloud/wiki
 
   > my_cloudserver_ip = "10.0.0.1"
 
-6. rename www/config.php.dist to config.php
-7. set DB credentials in www/config.php
-8. add your device to the database
+6. rename www/conf.sample.php to www/conf.php
+7. set DB credentials in www/conf.php
+8. install composer ```curl https://raw.githubusercontent.com/composer/getcomposer.org/master/web/installer | php --``` 
+9. install dependencies ```php composer.phar install```
+10. add your device to the database
 
   minimal required information: DID (integer), enckey (16 Byte String) (you find both in /mnt/default/device.conf)
   
