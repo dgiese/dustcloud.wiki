@@ -14,7 +14,7 @@ First of all you need to add the repo for php5 jessie, stretch doesn't support p
 _____________________________________________________________________________________________________
 Raspbian stretch:
 
-* sudo apt-get install apache2 php php-mysqli mysql-server python3 python3-pip git
+* sudo apt-get install apache2 php php-mysqli mysql-server python3 python3-pip git php-mbstring php-phar php-json
 
 ______________________________________________________________________________________________________
 Both versions:
@@ -36,9 +36,14 @@ Both versions:
 ### #create a page on your apache server (accessible as "your_ip_or_domainname:81/dustcloud"
 * mkdir /var/www/html/dustcloud
 * cp www/* /var/www/html/dustcloud/
-* mv /var/www/html/dustcloud/config.php.dist /var/www/html/dustcloud/config.php
-* sed -i -e 's/user123/dustcloud/g' /var/www/html/dustcloud/config.php
-* sed -i -e "s/const DB_PASS = ''/const DB_PASS = 'dustcloudpw'/g" /var/www/html/dustcloud/config.php
+* mv /var/www/html/dustcloud/conf.sample.php /var/www/html/dustcloud/conf.php
+* sed -i -e 's/user123/dustcloud/g' /var/www/html/dustcloud/conf.php
+* sed -i -e "s/'password' => '',/'password' => 'dustcloudpw',/g" /var/www/html/dustcloud/conf.php
+
+### # install composer  (Dependency Manager for PHP)
+* cd /var/www/html/dustcloud/
+* curl https://raw.githubusercontent.com/composer/getcomposer.org/master/web/installer | php --
+* php composer.phar install
 
 ### #replace the 123.123.123.123 with your own external ip address
 * sed -i -e 's/pymysql.connect("localhost","dustcloud","","dustcloud")/pymysql.connect("localhost","dustcloud","dustcloudpw","dustcloud")/g' server.py
