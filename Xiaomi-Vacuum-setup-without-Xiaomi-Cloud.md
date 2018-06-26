@@ -7,7 +7,7 @@ You can use the `--disable-xiaomi` option when building the firmware to prevent 
 ### 2. To prevent any data leak, deny the vacuum internet connectivity. 
 This can be done in multiple ways. The first option was described above, using the `--disable-xiaomi` build command. This enters common Xiaomi servers to the hosts file, preventing the Vacuum to resolve the DNS entries for these servers. Additionally, you can use iptables on the device itself to prevent any traffic from going outside.
 ```
-# iptables -A OUTPUT -d 192.168.0.0/24 -j ACCEPT
+# iptables -A OUTPUT -d 192.168.0.0/16 -j ACCEPT
 # iptables -A OUTPUT -d 127.0.0.0/8 -j ACCEPT
 # iptables -A OUTPUT -j DROP
 ```
