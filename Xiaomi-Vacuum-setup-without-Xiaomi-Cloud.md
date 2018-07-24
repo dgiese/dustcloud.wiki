@@ -18,6 +18,11 @@ Finally, you can deny access in your firewall if you want to be really sure noth
 Local traffic is matched first and allowed, while any other traffic is denied by default.
 
 ### 3. Connect the Xiaomi Vacuum to your own wifi
+Get the initial_token first using:
+```
+$ mirobo --debug discover --handshake true
+```
+With this token call:
 ```
 $ mirobo --ip=192.168.8.1 --token=initial_token configure_wifi mySSID myPASSWD
 ```
