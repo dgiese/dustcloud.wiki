@@ -17,4 +17,5 @@
    * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
    * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
    * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
+   * [Important files to back up](/dgiese/dustcloud/wiki/Files-to-be-backed-up)
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
