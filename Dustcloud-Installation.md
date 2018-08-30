@@ -4,6 +4,7 @@ See [Preparations on the Vacuum Robots](https://github.com/dgiese/dustcloud/wiki
 ## Requirements
 - MySQL/MariaDB Database server
 - Webserver with PHP
+- php-mysqli
 - Python3
 - python-miio
 - composer (Dependency Manager for PHP)
