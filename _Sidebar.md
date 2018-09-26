@@ -1,4 +1,4 @@
-**Navigation**
+**Navigation1**
 * [Home](/dgiese/dustcloud/wiki)
     * [FAQ](/dgiese/dustcloud/wiki#faq)
     * [Statistic collection](/dgiese/dustcloud/wiki/Statistic-collection)
