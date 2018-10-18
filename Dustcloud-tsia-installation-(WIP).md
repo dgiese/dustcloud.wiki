@@ -1,4 +1,4 @@
-This commands work make Tsia's pull request work under a clean Ubuntu 16.04.
+This commands make Tsia's pull request work under a clean Ubuntu 16.04.  
 We assume that we want to install dustcloud to /opt and that it should not run as root.
 
 `apt install git`  
