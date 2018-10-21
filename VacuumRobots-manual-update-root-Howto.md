@@ -79,7 +79,6 @@ export LANG=en_US.UTF-8```
 1. Install ccrypt: `brew install ccrypt`
 1. Create a ssh keypair: `ssh-keygen -f ~/.ssh/id_rsa_xiaomi`
 1. Create an `authorized_keys` file and place the content of ~/.ssh/id_rsa_xiaomi.pub in there: `cat ~/.ssh/id_rsa_xiaomi.pub > <this-repo-path>/xiaomi.vacuum.gen1/firmwarebuilder/authorized_keys`
-1. Make the imagebuilder.sh script executable: `chmod +x <this-repo-path>/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh`
 1. Install fuse and ext4 support to open the firmware images
 	* `brew cask install osxfuse`
 	* `brew install m4 autoconf automake libtool e2fsprogs`
