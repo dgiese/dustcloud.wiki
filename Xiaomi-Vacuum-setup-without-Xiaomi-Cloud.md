@@ -24,7 +24,7 @@ $ mirobo --debug discover --handshake true
 ```
 With this token call:
 ```
-$ mirobo --ip=192.168.8.1 --token=initial_token configure_wifi mySSID myPASSWD
+$ mirobo --ip=192.168.8.1 --token=initial_token configure-wifi mySSID myPASSWD
 ```
 
 After this, your device will generate a new token `new_token` to be used instead of  `initial_token`. If all went well, you can still connect to your device using SSH. The new token can be obtained by running on the vacuum:
