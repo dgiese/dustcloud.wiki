@@ -37,4 +37,4 @@ Now comes the semi-unknown part. We're not supersure if with the new token, the 
 $ mirobo --ip=robo_ip --token=new_token status
 ```
 
-If it's still not responding, try every hour or so. We're not sure what causes this lack or response, but so far it started working after some time and/or a reboot.
+If it's still not responding, try every hour or so. We're not sure what causes this lack or response, but so far it started working after some time and/or a reboot. (possible explanation: before becoming responsive to the status command the robot tried to resolve ntp servers. After issuieng an ```ntpdate <my_ntp_server_ip>``` from the command line of the robot it responded immediatly to the status command - anybody can confirm this?)
