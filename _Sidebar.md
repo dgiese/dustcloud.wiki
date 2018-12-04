@@ -18,5 +18,5 @@
    * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
    * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
    * [Important files to back up](/dgiese/dustcloud/wiki/Files-to-be-backed-up)
-   * [Firmware download from Xiaomi](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Robots-Firmware-download-from-Xiaomi-Servers)
+   * [Firmware](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware)
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
