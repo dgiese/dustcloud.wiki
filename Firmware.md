@@ -1,0 +1,54 @@
+| WARNING: New Untested Firmware could potentially remove root and break some open source tools |
+| --- |
+
+For some firmware versions it is possible to download them from Xiaomi's CDN directly. The availability of firmware files is dependent of server location and region.
+
+### File name convention
+v11_00XXXX.pkg
+A higher number for XXXX does not mean a newer firmware. It seams that there are multiple branches of firmware, sometimes depending on region, some times also dependent on features.
+
+#### 1XXX
+1004 (<100MByte filesize): old Gen1 development firmware
+1131-1213 (<100MByte filesize): old Gen1 development firmware
+1168 (>100MByte filesize): Gen2 firmware
+1228 (>100MByte filesize): Gen2 firmware
+15xx (>100MByte filesize): Gen2 firmware (~Aug 2018)
+16xx (>100MByte filesize): Gen2 firmware (Sept 2018-)
+17xx (>100MByte filesize): Gen2 firmware (Sept 2018-)
+
+#### 3XXX
+
+3000-3096 (<100MByte filesize): old Gen1 firmware
+3132
+3357-3514 (>100MByte filesize): Gen1 firmware (Aug 2018 - Oct 2018)
+
+### Gen1
+`https://cdn.awsbj0.fds.api.mi-img.com/updpkg/[package name]`
+
+Example:
+
+https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003416.pkg
+
+### Gen2
+`https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/[package name]`
+
+Example:
+
+https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001228.pkg
+
+| WARNING: New Untested Firmware could potentially remove root and break some open source tools |
+| --- |
+
+# Tested Firmware
+Reportedly rootable Firmware versions (Community submitted use at your own risk)
+
+### Gen1
+| FW Version Number | FW Package name |
+| --- | --- |
+| 3.3.9_003194 | v11_003194.pkg |
+| 3.3.9_003132 | v11_003132.pkg |
+
+### Gen2
+| FW Version Number | FW Package name |
+| --- | --- |
+| | | |
