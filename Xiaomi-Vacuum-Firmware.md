@@ -64,3 +64,16 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | --- | --- |
 | | v11_001228.pkg |
 | | v11_001518.pkg |
+
+# Official rolled out versions
+Please report here the version that your Mi Home App is reporting as the latest version.
+
+### Gen1
+| FW Version Number | Region (EU,US,Mainland,...)| Date | 
+| --- | --- | --- |
+| xxxx | EU | xx.xx.xxxx |
+
+### Gen2
+| FW Version Number | Region (EU,US,Mainland,...)| Date | 
+| --- | --- | --- |
+| xxxx | EU | xx.xx.xxxx |
