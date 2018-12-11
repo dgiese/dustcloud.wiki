@@ -71,7 +71,7 @@ Please report here the version that your Mi Home App is reporting as the latest 
 ### Gen1
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? |
 | --- | --- | --- | --- |
-| xxxx | EU | xx.xx.xxxx | --- |
+| 3.3.9_003452 | EU | 30.11.2018 | bugfixes |
 
 ### Gen2
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? |
