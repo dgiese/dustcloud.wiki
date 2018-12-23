@@ -1,10 +1,28 @@
-| Device name             | model_id             | Configuration   | ARCH                      | OS           | RAM  | Flash | Wifi | Zigbee | Devboard | FW format            | Key Extraction |
-|-------------------------|----------------------|-----------------|---------------------------|--------------|------|-------|------|--------|----------|----------------------|----------------|
-| Vacuum Robot Gen1       | rockrobo.vacuum.v1   | R16.STM32.G1    | 4x ARM-Cortex A/Cortex M3 | Ubuntu 14.04 | 512M | 4G    | yes  |        |          | encrypted Ext4 image | Root, Uboot    |
-| Vacuum Robot Gen2       | roborock.vacuum.s5   | R16.STM32.A3.G1 | 4x ARM-Cortex A/Cortex M3 | Ubuntu 14.04 | 512M |       | yes  |        |          | encrypted Ext4 image | Root, Uboot    |
-| Lumi Smart Home Gateway | lumi.gateway.v3      | Marvell 88MW302 | ARM Cortex M4F            | RTOS         | 512K | 16M   | yes  | JN5169 |          | Marvell unencrypted  | Update, SWD    |
-| Yeelink Light Strip     | yeelink.light.strip1 | Marvell 88MW300 | ARM Cortex M4F            | RTOS         | 512K | 4M    | yes  |        |          | Marvell unencrypted  | Update, SWD    |
-| Yeelink Light Mono1     | yeelink.light.mono1  | Marvell 88MW300 | ARM Cortex M4F            | RTOS         | 512K | 4M    | yes  |        |          | Marvell unencrypted  | Update         |
-| Yeelink Light Color     | yeelink.light.color1 | Marvell 88MW300 | ARM Cortex M4F            | RTOS         | 512K | 4M    | yes  |        |          | Marvell unencrypted  | Update         |
-| Xiaomi Wifi Plug/Socket | chuangmi.plug.m1     | Marvell 88MW300 | ARM Cortex M4F            | RTOS         | 512K | 4M    | yes  |        |          | Marvell unencrypted  | Update, SWD    |
-| Dafang Camera*          | isa.camera.df3       | Ingenic T20     | MIPS                      | Linux        | 128M | 16M   | yes  |        |          |                      | UART           |
+| Device name                     | Region | model_id                |
+|---------------------------------|--------|-------------------------|
+| Vacuum Robot Gen1               | CN     | rockrobo.vacuum.v1      |
+| Vacuum Robot Gen2               | EU     | roborock.vacuum.s5      |
+| Vacuum Robot Gen2               | CN     | roborock.vacuum.s5      |
+| Lumi Smart Home Gateway         | CN     | lumi.gateway.v3         |
+| Lumi Smart Home Gateway         | *      | lumi.gateway.miXX01     |
+| Yeelink Light Strip             | CN     | yeelink.light.strip1    |
+| Yeelink Light Mono1             | CN     | yeelink.light.mono1     |
+| Yeelink Light Color             | CN     | yeelink.light.color1    |
+| Xiaomi Wifi Plug/Socket         | CN     | chuangmi.plug.m1        |
+| Yeelink Bedside lamp            | CN     | yeelink.light.bslamp1   |
+| Yeelink Bedside lamp            | TW     | yeelink.light.bslamp1   |
+| Yeelink Ceiling Lamp            | CN     | yeelink.light.ceiling1  |
+| Philips Ceiling Lamp            | CN     | philips.light.ceiling   |
+| Dafang Camera*                  | CN     | isa.camera.df3          |
+| Philips Light Bulb              | CN     | philips.light.bulb      |
+| Philips Eyecare                 | CN     | philips.light.sread1    |
+| Yeelink Desklamp                | CN     | yeelink.light.lamp1     |
+| XiaoFang WiFi Camera*           | CN     | isa.camera.isc5         |
+| Xiaomi Mi Wifi Speaker          | CN     | xiaomi.wifispeaker.v1   |
+| Aqara Smart IP Camera           | CN     | lumi.camera.aq1         |
+| Xiaomi Wifi Outlet Power Strip  | CN     | zimi.powerstrip.v2      |
+| Yeelink YLDP06YL Smart RGB Bulb | EU?    | yeelink.light.color2    |
+| Yeelink Smart White Bulb        | EU?    | yeelink.light.ct2       |
+| Philips Downlight               | CN     | philips.light.downlight |
+| Tinymu Smart Toilet Seat        | CN     | tinymu.toiletlid.v1     |
+| Xiaomi IH Rice cooker           | TW     | chunmi.cooker.normal1   |
