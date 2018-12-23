@@ -26,3 +26,5 @@
 | Philips Downlight               | CN     | philips.light.downlight |
 | Tinymu Smart Toilet Seat        | CN     | tinymu.toiletlid.v1     |
 | Xiaomi IH Rice cooker           | TW     | chunmi.cooker.normal1   |
+
+See the device specs here: https://github.com/dgiese/dustcloud-documentation/blob/master/devices-specs.xlsx
