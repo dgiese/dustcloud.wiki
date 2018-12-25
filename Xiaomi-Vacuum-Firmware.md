@@ -76,4 +76,4 @@ Please report here the version that your Mi Home App is reporting as the latest 
 ### Gen2
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | rootable? |
 | --- | --- | --- | --- | --- |
-| xxxx | EU | xx.xx.xxxx | --- | --- |
+| 3.3.0_001702 | US | 30.11.2018 | bugfixes (virtual wall works) | yes |
