@@ -58,6 +58,7 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | --- | --- |
 | 3.3.9_003194 | v11_003194.pkg |
 | 3.3.9_003132 | v11_003132.pkg |
+| 3.3.9_003452 | v11_003452.pkg |
 
 ### Gen2
 | FW Version Number | FW Package name |
@@ -74,6 +75,6 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | 3.3.9_003452 | EU,US(Asia) | 30.11.2018 | bugfixes | yes |
 
 ### Gen2
-| FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | rootable? |
-| --- | --- | --- | --- | --- |
-| 3.3.0_001702 | US | 30.11.2018 | bugfixes (virtual wall works) | yes |
+| FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | Remarks | rootable? |
+| --- | --- | --- | --- | --- | --- |
+| 3.3.0_001702 | US | 30.11.2018 | bugfixes | virtual wall works, rrlogd encrypted | yes |
