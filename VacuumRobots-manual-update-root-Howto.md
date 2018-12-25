@@ -4,21 +4,23 @@ There is a automatic tool for flashing. See [flasher.py](/dgiese/dustcloud/blob/
 ## Warning:
 Do not flash Gen2 firmware to Gen1, and vice versa!
 
-## Preparation
+## General idea
 1. Install [python-miio](https://github.com/rytilahti/python-miio) (python3!)
 1. Install ccrypt(apt-get install ccrypt)
 1. Create custom image with imagebuilder.sh, Copy MD5 sum
 	* you need to create your own ssh keypair and create an authorized key file
 		* for Windows you might use PuttyGen to create the keypair
-	* copy english.pkg (or your #LanguageCode#.pkg) and v11_xxxxxx.pkg into folder of the imagebuilder.sh
+	* copy language pack (#LanguageCode#.pkg) and v11_xxxxxx.pkg into folder of the imagebuilder.sh
+                * english.pkg is obsolete now, all new firmwares contain the new english soundfiles
+                * to enable english by default, you need to convert your vacuum from CCC to CE (see Repo)
 	* image builder needs to be as root (need to mount image)
-		* if you use Windows: you need to run it in a Linux VM
+		* if you use Windows: you need to run it in a Linux VM, Windows WSL does not work
 1. Install local webserver and place created image (located in /output) into htdocs
 	* do not change filename, it must have the format v11_xxxxxx.pkg
 	* You may use also the integrated Python3-HTTP-Server
 1. Connect the vacuum robot to the charging station
 
-## Update
+## Update without automatic flasher (obsolete if you use flasher.py)
 1. Put vacuum robot in unprovisioned mode (press WiFi button)
 1. Connect to open WiFi of the robot(rockrobo-XXXX)
 	* Do not connect to any other network (e.g. LAN)
@@ -41,14 +43,14 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 These instructions were tested on Ubuntu 14.04 and 17.10 and Fedora 27. 
 #### Create the firmware image
 1. Install the required packages: 
-Ubuntu: `sudo apt-get install ccrypt git wget`
-Fedora: `sudo dnf install ccrypt git wget`
+Ubuntu: `sudo apt-get install ccrypt git wget unzip`
+Fedora: `sudo dnf install ccrypt git wget unzip`
 1. Create a working directory: `mkdir dc && cd dc`
-1. Download the dustcloud repository: `git clone https://github.com/dgiese/dustcloud.git`
+1. Download the dustcloud firmwarebuilder: `wget https://github.com/dgiese/dustcloud/releases/download/0.1/firmwarebuilder_0.1.zip`
+   * Unzip the file `unzip firmwarebuilder_0.1.zip`
 1. Download the firmware image and language data:
-   * For Xiaomi Gen 2 download the latest `.pkg` from here: <https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/>
-   * For Xiaomi Gen 1 download the latest `.pkg` from here: <https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen1/original/encrypted/>
-   * For both Xiaomi: `wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg`
+   * Find the latest `.pkg` link from here: <https://github.com/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware>
+   * You need to select the correct model (Gen1/Gen2)!
 1. Copy your public SSH key to the working directory: `cp ~/.ssh/id_rsa.pub .`
    * if you don't have SSH keys yet, refer to [this guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) to create them.
 1. Run the image builder: `sudo ./dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh -f v11_001228.pkg -k id_rsa.pub`
@@ -62,7 +64,7 @@ This assumes we are still in the working directory from the building step.
 1. Install wheel so the other packages can be installed successfully: `pip install wheel`
 1. Install python-miio for communicating with the vacuum: `pip install python-miio`
 1. Now press the wifi button on your vacuum and join the wifi created by it ('roborock-vacuum-s5_XXXXXXXX' or similar).
-1. Use the flasher script to upload the new firmware: `python dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -f output/v11_001228.pkg`
+1. Use the flasher script to upload the new firmware: `python flasher.py -f output/v11_001228.pkg`
 1. The update takes several minutes. After the upload is complete, the robot explains that it is now going to install an upgrade and restarts when it is complete. Once the robot has successfully restarted, you can connect to it via SSH.
 
 ### Instructions on Mac OS
