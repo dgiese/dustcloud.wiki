@@ -32,7 +32,7 @@ This requires a rooted vacuum cleaner and SSH access to the vacuum.
   > logserver=awsde0.fds.api.xiaomi.com  
  * Make sure that the lines are the only content in your file!
  * press "ESC"
- * If the file looks ok, press ":q". If the file looks broken, then press ":q!" and start again.
+ * If the file looks ok, press ":wq". If the file looks broken, then press ":q!" and start again.
  * **It is crucial that the content is exact this and nothing else. The linebreaks must be correct!**
 1. Reboot your vacuum `reboot`
 
