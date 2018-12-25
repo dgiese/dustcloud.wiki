@@ -13,7 +13,7 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 		* for Windows you might use PuttyGen to create the keypair
 	* copy language pack (#LanguageCode#.pkg) and v11_xxxxxx.pkg into folder of the imagebuilder.sh
 		* english.pkg is obsolete now, all new firmwares contain the new english soundfiles  
-		* to enable english by default, you need to convert your vacuum from CCC to CE (see Repo)
+		* to enable english by default, you need to convert your vacuum from CCC to CE (see [here](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion))
 	* image builder needs to be as root (need to mount image)
 		* if you use Windows: you need to run it in a Linux VM, Windows WSL and MacOS does not work
 1. Install local webserver and place created image (located in /output) into htdocs
