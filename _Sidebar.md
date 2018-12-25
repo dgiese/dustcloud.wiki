@@ -17,4 +17,5 @@
    * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
    * [Important files to back up](/dgiese/dustcloud/wiki/Files-to-be-backed-up)
    * [Firmware](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware)
+   * [Conversion CCC to CE](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion)
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
