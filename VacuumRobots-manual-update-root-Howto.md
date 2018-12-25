@@ -1,5 +1,6 @@
 ## Hint:
-There is a automatic tool for flashing. See [flasher.py](/dgiese/dustcloud/blob/master/devices/xiaomi.vacuum/firmwarebuilder/flasher.py) in `devices/xiaomi.vacuum/firmwarebuilder`. Details can be found in the [PR#47](https://github.com/dgiese/dustcloud/pull/47)
+There is a automatic tool for flashing. See flasher.py in the [firmwarebuilder release](https://github.com/dgiese/dustcloud/releases/download/0.1/firmwarebuilder_0.1.zip).  
+Details can be found in the [PR#47](https://github.com/dgiese/dustcloud/pull/47)
 
 ## Warning:
 Do not flash Gen2 firmware to Gen1, and vice versa!
@@ -11,8 +12,8 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 	* you need to create your own ssh keypair and create an authorized key file
 		* for Windows you might use PuttyGen to create the keypair
 	* copy language pack (#LanguageCode#.pkg) and v11_xxxxxx.pkg into folder of the imagebuilder.sh
-                * english.pkg is obsolete now, all new firmwares contain the new english soundfiles
-                * to enable english by default, you need to convert your vacuum from CCC to CE (see Repo)
+		* english.pkg is obsolete now, all new firmwares contain the new english soundfiles  
+		* to enable english by default, you need to convert your vacuum from CCC to CE (see Repo)
 	* image builder needs to be as root (need to mount image)
 		* if you use Windows: you need to run it in a Linux VM, Windows WSL does not work
 1. Install local webserver and place created image (located in /output) into htdocs
@@ -42,9 +43,9 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 ### Instructions on Linux
 These instructions were tested on Ubuntu 14.04 and 17.10 and Fedora 27. 
 #### Create the firmware image
-1. Install the required packages: 
-Ubuntu: `sudo apt-get install ccrypt git wget unzip`
-Fedora: `sudo dnf install ccrypt git wget unzip`
+1. Install the required packages:  
+Ubuntu: `sudo apt-get install ccrypt git wget unzip`  
+Fedora: `sudo dnf install ccrypt git wget unzip` 
 1. Create a working directory: `mkdir dc && cd dc`
 1. Download the dustcloud firmwarebuilder: `wget https://github.com/dgiese/dustcloud/releases/download/0.1/firmwarebuilder_0.1.zip`
    * Unzip the file `unzip firmwarebuilder_0.1.zip`
