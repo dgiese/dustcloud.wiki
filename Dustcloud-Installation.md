@@ -39,16 +39,16 @@ su -c "python3 /opt/dustcloud/server.py --enable-live-map --http-proxy localhost
 
 ---
 Content of setup.sql  
-CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustcloud';  
-GRANT USAGE ON *.* TO 'dustcloud'@'localhost';  
-CREATE DATABASE IF NOT EXISTS dustcloud;  
-GRANT ALL PRIVILEGES ON dustcloud.* TO 'dustcloud'@'localhost';  
+`CREATE USER 'dustcloud'@'localhost' IDENTIFIED by 'dustcloud';`  
+`GRANT USAGE ON *.* TO 'dustcloud'@'localhost';`  
+`CREATE DATABASE IF NOT EXISTS dustcloud`;  
+`GRANT ALL PRIVILEGES ON dustcloud.* TO 'dustcloud'@'localhost';`  
 
-Content of dustcloud.conf
-Alias /dustcloud /opt/dustcloud/www/public  
-  
-<Directory /opt/dustcloud/www/>  
-Options Indexes FollowSymLinks MultiViews  
-AllowOverride None  
-Require all granted  
-</Directory>  
+***
+Content of dustcloud.conf  
+`Alias /dustcloud /opt/dustcloud/www/public`  
+`<Directory /opt/dustcloud/www/>`  
+` Options Indexes FollowSymLinks MultiViews`  
+` AllowOverride None`  
+`Require all granted`  
+`</Directory>`    
