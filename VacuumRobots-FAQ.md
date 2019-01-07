@@ -42,3 +42,10 @@ Read out the token on the robot via SSH
 ```
 printf $(cat /mnt/data/miio/device.token) | xxd -p
 ```
+
+### Get device DID
+
+Read out the DID on the robot via SSH
+```
+cat /mnt/default/device.conf
+```
