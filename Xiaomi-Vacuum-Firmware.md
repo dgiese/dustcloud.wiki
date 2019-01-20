@@ -78,4 +78,4 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | Remarks | rootable? |
 | --- | --- | --- | --- | --- | --- |
 | 3.3.0_001702 | US | 30.11.2018 | bugfixes | virtual wall works, rrlogd encrypted | yes |
-| 3.3.9_001702 | EU | 24.12.2018 | ? | ? | ? |
+| 3.3.9_001702 | EU | 24.12.2018 | bugfixes | ? | yes |
