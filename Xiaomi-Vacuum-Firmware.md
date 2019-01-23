@@ -59,6 +59,7 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | 3.3.9_003194 | v11_003194.pkg |
 | 3.3.9_003132 | v11_003132.pkg |
 | 3.3.9_003452 | v11_003452.pkg |
+| 3.3.9_003600 | v11_003600.pkg |
 
 ### Gen2
 | FW Version Number | FW Package name |
