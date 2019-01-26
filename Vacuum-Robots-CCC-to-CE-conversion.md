@@ -12,7 +12,7 @@ This file is interpreted by the U-Boot bootloader and the software. For CCC mode
 This requires a rooted vacuum cleaner and SSH access to the vacuum.
 1. SSH to the vacuum cleaner
 1. `mount /mnt/default/ -o remount,rw`
-1. `vi /mnt/default/rockrobo.conf`
+1. `vi /mnt/default/roborock.conf`
  * press "i" to enable edit mode
  * for Gen1 paste:
   > language=en  
