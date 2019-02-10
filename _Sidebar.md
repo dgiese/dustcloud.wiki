@@ -2,6 +2,17 @@
 * [Home](/dgiese/dustcloud/wiki)
     * [FAQ](/dgiese/dustcloud/wiki#faq)
     * [Statistic collection](/dgiese/dustcloud/wiki/Statistic-collection)
+* Vacuum Robots
+   * [Firmware](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware)
+   * [Cloud-free firmware image with Valetuo](/dgiese/dustcloud/wiki/Cloud-Free-Firmware-Image-With-Valetudo)
+   * [Factory Reset](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Robots-Factory-Reset)
+   * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
+   * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
+   * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
+   * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
+   * [Important files to back up](/dgiese/dustcloud/wiki/Files-to-be-backed-up)
+   * [Conversion CCC to CE](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion)
+   * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
 * [Documentation](/dgiese/dustcloud-documentation)
 * Dustcloud
    * Installation
@@ -9,13 +20,3 @@
        * [General installation](/dgiese/dustcloud/wiki/Dustcloud-Installation)
    * [Supported Devices](/dgiese/dustcloud/wiki/Supported-Devices)
    * [Live Map](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#live-map)
-* Vacuum Robots
-   * [Factory Reset](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Robots-Factory-Reset)
-   * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
-   * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
-   * [Setup without Xiaomi Cloud](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-setup-without-Xiaomi-Cloud)
-   * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
-   * [Important files to back up](/dgiese/dustcloud/wiki/Files-to-be-backed-up)
-   * [Firmware](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware)
-   * [Conversion CCC to CE](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion)
-   * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
