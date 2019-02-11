@@ -77,14 +77,14 @@ If you choose to create the keys in another location, remember your chosen locat
        
 9. Download the latest firmware (e.g. v001792)
 
-       wget https://dustcloud.seemoo.de/public/temp/v11_001792.pkg
+       wget https://dustcloud.seemoo.de/public/temp/v11_001712.pkg
 
 10. Download sound package
 
         wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg
         popd
 
-If you followed the above commands, your`rockrobo` directory structure should now look like this:
+If you followed the above commands, your `rockrobo` directory structure should now look like this:
 ```
 tree -L 2 rockrobo/
 rockrobo/
@@ -182,7 +182,7 @@ Now we are finally ready to flash the firmware.
 Flash the firmware using:
 
 ```
-python3 dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -f image/output/v11_001792.pkg
+python3 dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -f image/output/v11_001712.pkg
 ```
 
 After the successful transfer of the image to the robot, the robot will start flashing the image. This will take about 5~10 minutes. After the process is done, the robot will state that the update was successful.
