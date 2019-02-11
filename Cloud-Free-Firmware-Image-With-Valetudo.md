@@ -77,7 +77,7 @@ If you choose to create the keys in another location, remember your chosen locat
        
 9. Download the latest firmware (e.g. v001712)
 
-       wget https://dustcloud.seemoo.de/public/temp/v11_001712.pkg
+       wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001792.pkg
 
 10. Download sound package
 
