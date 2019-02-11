@@ -75,7 +75,7 @@ If you choose to create the keys in another location, remember your chosen locat
        mkdir firmware
        pushd firmware
        
-9. Download the latest firmware (e.g. v001792)
+9. Download the latest firmware (e.g. v001712)
 
        wget https://dustcloud.seemoo.de/public/temp/v11_001712.pkg
 
@@ -106,7 +106,7 @@ rockrobo/
 │   └── README.md
 ├── firmware
 │   ├── english.pkg
-│   └── v11_001792.pkg
+│   └── v11_001712.pkg
 ├── rrlogd-patcher
 │   └── patcher.py
 └── valetudo
@@ -124,7 +124,7 @@ To create the firmware image you should run the following commands:
 mkdir image
 cd image     
 sudo ../dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh \
-     --firmware=../firmware/v11_001792.pkg \
+     --firmware=../firmware/v11_001712.pkg \
      --soundfile=../firmware/english.pkg \
      --public-key=$HOME/.ssh/id_ed25519.pub \
      --dummycloud-path=../dummycloud \
