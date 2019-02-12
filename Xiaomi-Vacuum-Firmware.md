@@ -44,7 +44,7 @@ https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003416.pkg
 
 Example:
 
-https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001228.pkg
+https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001712.pkg
 
 | WARNING: New Untested Firmware could potentially remove root and break some open source tools |
 | --- |
@@ -65,6 +65,9 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | --- | --- |
 | | v11_001228.pkg |
 | | v11_001518.pkg |
+| | v11_001633.pkg |
+| | v11_001702.pkg |
+| | v11_001712.pkg |
 
 # Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
