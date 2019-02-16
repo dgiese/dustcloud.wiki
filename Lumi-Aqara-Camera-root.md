@@ -28,8 +28,7 @@ Learn why this works here: https://www.youtube.com/watch?v=DHsqb2poGII or http:/
 ## Rooting (using mtd3)
 1. This method gives you the most freedom, survives updates but is dangerous (as you have only one copy)
 1. You can use my prebuild version of the partition from [here](https://github.com/dgiese/dustcloud-documentation/tree/master/lumi.camera.aq1/mod)
-1. OR: You can build your own version
-    + Example for mtd3 (skip this if you use my version)
+1. OR: You can build your own version (skip this if you use my version)
     + (This assumes that you have the the backup of your partition on your computer)  
   ```
 unsquashfs mtdblock3
