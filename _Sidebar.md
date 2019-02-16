@@ -12,6 +12,8 @@
    * [Extract Maps](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Maps#extract-cleaning-maps)
    * [Conversion CCC to CE](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion)
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
+* Lumi Aqara Camera (experimental)
+   * [Rooting](/dgiese/dustcloud/wiki/Lumi-Aqara-Camera-root)
 * [Documentation](/dgiese/dustcloud-documentation)
 * Dustcloud
    * Installation
