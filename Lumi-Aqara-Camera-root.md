@@ -32,8 +32,21 @@ Learn why this works here: https://www.youtube.com/watch?v=DHsqb2poGII or http:/
     + (This assumes that you have the the backup of your partition on your computer)  
   ```
 unsquashfs mtdblock3
-(do your modifications, e.g. patching /etc/passwd or soundfiles)
-mksquashfs squashfs-root/ mtdblock3new -force-uid 1000 -force-gid 1000 -comp xz
+(do your modifications, e.g. patching /etc/passwd, /lumi/lumi_rum.sh or soundfiles)
+mksquashfs squashfs-root/ mtdblock3dustcloud -force-uid 1000 -force-gid 1000 -comp xz
 (make sure that the maximum partition size is not exceeded)
   ```
 4. run "flashcp /mnt/mtdblock3dustcloud /dev/mtd3" (this will likely brick your device at this point)
+
+## Rooting (using mtd4/mtd5)
+1. This method is safer, but does not survive updates
+ You can build your own version (skip this if you use my version)
+    + (This assumes that you have the the backup of your partition on your computer)  
+  ```
+unsquashfs mtdblock4
+(do your modifications, e.g. patching lumi_app.sh)
+mksquashfs squashfs-root/ mtdblock4new -force-uid 1000 -force-gid 1000 -comp xz
+(make sure that the maximum partition size is not exceeded)
+  ```
+4. run "flashcp /mnt/mtdblock4new /dev/mtd5"
+5. run "flashcp /mnt/mtdblock4new /dev/mtd4"
