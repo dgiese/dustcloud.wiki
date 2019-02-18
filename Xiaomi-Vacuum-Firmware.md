@@ -1,7 +1,11 @@
 | WARNING: New Untested Firmware could potentially remove root and break some open source tools |
 | --- |
 
-For some firmware versions it is possible to download them from Xiaomi's CDN directly. The availability of firmware files is dependent of server location and region. Mirrored copies of the firmwares can be found here: https://dustcloud.seemoo.de/public/temp, https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen1/, https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/
+For some firmware versions it is possible to download them from Xiaomi's CDN directly. The availability of firmware files is dependent of server location and region. Mirrored copies of the firmwares can be found here:
+* https://dustcloud.seemoo.de/public/temp
+* https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen1/
+* https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/
+
 ### File name convention
 v11_00XXXX.pkg 
 
