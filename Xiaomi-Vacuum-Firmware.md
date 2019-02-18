@@ -91,5 +91,5 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | --- | --- | --- | --- | --- | --- |
 | 3.3.0_001702 | US | 30.11.2018 | bugfixes | virtual wall works, rrlogd encrypted | yes |
 | 3.3.9_001702 | EU | 24.12.2018 | bugfixes | ? | yes |
-| 3.3.9_001712 | EU | 02.01.2019 | bugfixes | ? | yes |
+| 3.3.9_001712 | EU | 03.01.2019 | bugfixes | ? | yes |
 | 3.3.9_001720 | EU | ? | bugfixes | ? | yes |
