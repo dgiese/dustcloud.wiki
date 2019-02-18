@@ -50,3 +50,19 @@ mksquashfs squashfs-root/ mtdblock4new -force-uid 1000 -force-gid 1000 -comp xz
   ```
 4. run "flashcp /mnt/mtdblock4new /dev/mtd5"
 5. run "flashcp /mnt/mtdblock4new /dev/mtd4"
+
+## Rooting / Recovering from messed up mtd3 (via SPI flash)
+1. This method is necessary in case you experienced a crash while flashing or something else went wrong. You need a SPI reader (e.g. Raspberry PI with flashrom, see [here](https://www.flashrom.org/RaspberryPi) how) and need to unsolder the SPI flash chip.
+2. Dump (if not already done) the whole SPI flash
+```
+sudo flashrom -p linux_spi:dev=/dev/spidev0.0 -r dump.rom
+```
+3. Create a working mtd3 partition (see above)
+4. Patch the SPI flash image (here called dump_fixed.rom) with your patched copy of mtd3 (here called mtdblock3cod)
+```
+dd if=mtdblock3cod of=dump_fixed.rom bs=1 seek=2228224 conv=notrunc
+```
+5. Write new image to SPI flash
+```
+sudo flashrom -p linux_spi:dev=/dev/spidev0.0 -w dump_fixed.rom
+```
