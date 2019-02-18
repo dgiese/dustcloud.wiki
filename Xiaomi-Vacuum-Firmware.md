@@ -71,11 +71,12 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 ### Gen2
 | FW Version Number | FW Package name |
 | --- | --- |
-| | v11_001228.pkg |
-| | v11_001518.pkg |
-| | v11_001633.pkg |
-| | v11_001702.pkg |
-| | v11_001712.pkg |
+| 3.3.9_001228 | v11_001228.pkg |
+| 3.3.9_001518 | v11_001518.pkg |
+| 3.3.9_001633 | v11_001633.pkg |
+| 3.3.9_001702 | v11_001702.pkg |
+| 3.3.9_001712 | v11_001712.pkg |
+| 3.3.9_001720 | v11_001720.pkg |
 
 # Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
