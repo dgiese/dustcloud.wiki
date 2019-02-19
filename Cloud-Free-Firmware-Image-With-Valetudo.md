@@ -184,6 +184,20 @@ python3 dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -a X.X.X.X -t
 
 In this case you do not need to setup your WIFI on the robot again, like described at the bottom of this page.
 
+After the successful transfer of the image to the robot, the robot will start flashing the image. This will take about 5~10 minutes. After the process is done, the robot will state that the update was successful.
+
+Eventually, we can log in to our robot via ssh:
+
+```
+ssh root@192.168.8.1
+```
+
+If everything works out, you can now log in to your robot - enjoy.
+
+You're done now using this method. You can proceed to: "Check if dummycloud is correctly set up"
+
+If you face any trouble, check: "Flashing doesn't work"
+
 ──────────────────────────────────────────────────────────────
 Else:
 
@@ -211,7 +225,7 @@ ssh root@192.168.8.1
 
 If everything works out, you can now log in to your robot - enjoy.
 
-If not, read further.
+If you face any trouble, check: "Flashing doesn't work"
 
 ## Check if dummycloud is correctly set up
 Assuming you are logged into your robot, we can check if the dummycloud is correctly set up.
