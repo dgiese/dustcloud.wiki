@@ -3,6 +3,11 @@
 * **Gen1:** v11_003514 or newer
 * **Gen2:** v11_001702 or newer (latest tested: v11_001712)
 
+## Intro
+
+You will want to use a Linux based system. It doesn't matter if it is your base OS on your PC/Laptop, a VM on your PC, a Server or any other device like a Raspi. Chose the Distro you like (I'm more the Debian guy).
+Make sure it has access to your LAN/Internet. It does NOT NEED WIFI!
+
 ## Bulding the firmware
 
 ### Install required dependencides
@@ -171,6 +176,15 @@ pip3 install python-miio
 cd ..
 ```
 
+You do NOT NEED to reset your robo or change to a device with WIFI. The following command just requires you know the IP of your robot (get it from your router, you may even set the IP to never refresh) and the already existing token (google for the russian Mi Home app - it was the quickest and easiest way I was able to achieve it):
+
+```
+python3 dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -a X.X.X.X -t XXXXXXXXXXXXXXXX -f image/output/v11_001792.pkg
+```
+
+In this case you do not need to setup your WIFI on the robot again, like described at the bottom of this page.
+
+
 Next, turn your vacuum on and place it in the charger docking station. Connect yourself via WLAN to your robot, the SSID should be sth. like 
 
 `roborock-vacuum-s5_miap_****`
@@ -194,6 +208,8 @@ ssh root@192.168.8.1
 ```
 
 If everything works out, you can now log in to your robot - enjoy.
+
+If not, read further.
 
 ## Check if dummycloud is correctly set up
 Assuming you are logged into your robot, we can check if the dummycloud is correctly set up.
@@ -221,6 +237,8 @@ Furthermore, one can verify if the dummycloud is working directly on the robot. 
 ### Flashing doesn't work
 
 Make sure your firewall is turned off that the robot can connect to your machine for downloading the firmware.
+
+If you know your firewall can't be the reason for it, you may just try it again in the first place.
 
 ### Connect robot to your WiFi
 To integrate the unprovisionised robot to your local WiFi, you need to execute the following on your host PC (**not** on the robot) to obtain the robot's token:
