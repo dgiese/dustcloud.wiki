@@ -184,7 +184,7 @@ python3 dustcloud/devices/xiaomi.vacuum/firmwarebuilder/flasher.py -a X.X.X.X -t
 
 In this case you do not need to setup your WIFI on the robot again, like described at the bottom of this page.
 
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────
 Else:
 
 Next, turn your vacuum on and place it in the charger docking station. Connect yourself via WLAN to your robot, the SSID should be sth. like 
