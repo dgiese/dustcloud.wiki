@@ -84,12 +84,12 @@ Please report here the version that your Mi Home App is reporting as the latest 
 ### Gen1
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | rootable? |
 | --- | --- | --- | --- | --- |
-| 3.3.9_003452 | EU,US(Asia) | 30.11.2018 | bugfixes | yes |
+| 3.3.9_003452 | EU,US(Asia) | 2018-11-30 | bugfixes | yes |
 
 ### Gen2
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | Remarks | rootable? |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.0_001702 | US | 30.11.2018 | bugfixes | virtual wall works, rrlogd encrypted | yes |
-| 3.3.9_001702 | EU | 24.12.2018 | bugfixes | ? | yes |
-| 3.3.9_001712 | EU | 03.01.2019 | bugfixes | ? | yes |
-| 3.3.9_001720 | EU | ? | bugfixes | ? | yes |
+| 3.3.0_001702 | US | 2018-11-30 | bugfixes | virtual wall works, rrlogd encrypted | yes |
+| 3.3.9_001702 | EU | 2018-12-24 | bugfixes | ? | yes |
+| 3.3.9_001712 | EU | 2019-01-03 | bugfixes | ? | yes |
+| 3.3.9_001720 | EU | 2019-01-24 | bugfixes | ? | yes |
