@@ -282,3 +282,93 @@ iptables -A OUTPUT -j DROP
 ```
 
 Have fun!
+
+──────────────────────────────────────────────────────────────
+
+## Just for fun stuff
+
+### "Cleaning", freeing space, additional stuff
+
+If you're familiar with bash and want to play a bit more around, I can give you some advices.
+
+Let's start getting an editor you can at least work with:
+
+```
+apt update
+apt install vim
+```
+
+Then let's fix the apt sources:
+
+```
+vi /etc/apt/sources.list
+```
+
+And change the country code US to your country code. Doesn't make much sense to connect to the US if you're in the EU or in any other country. You could also "comment" the deb-src line. Those should be unnecessary and it saves you storage.
+Like:
+
+```
+deb http://de.ports.ubuntu.com/ubuntu-ports/ trusty-security main restricted
+#deb-src http://us.ports.ubuntu.com/ubuntu-ports/ trusty-security main restricted
+```
+
+Let's then clean the current apt lists and update again:
+
+```
+rm -rf /var/lib/apt/lists
+apt update
+```
+
+Now looking at "df -h" will most likely release to you that there is almost no storage.
+So making some storage "the dirty way": (in this case I decided to free some space to install docker and try my setup from my dedicated host)
+
+```
+mkdir -p /mnt/data/relocated/var/cache
+mkdir /mnt/data/relocated/var/lib
+
+mv /var/cache/apt /mnt/data/relocated/var/cache
+ln -s /mnt/data/relocated/var/cache/apt /var/cache/apt
+
+mv /var/lib/apt /mnt/data/relocated/var/lib
+ln -s /mnt/data/relocated/var/lib/apt /var/lib/apt
+
+mv /usr/local/bin/valetudo /mnt/data/valetudo/
+ln -s /mnt/data/valetudo/valetudo /usr/local/bin/valetudo
+
+mv /usr /mnt/data/relocated
+ln -s /mnt/data/relocated/usr /usr
+```
+
+You may want to have some tools which could be useful, at least for the update process of valetudo itself which I just did yesterday:
+
+```
+apt install locate wget curl
+updatedb
+```
+
+In my case, as said, I wanted to have Docker:
+
+```
+echo "deb [arch=armhf] https://download.docker.com/linux/ubuntu trusty stable" >> /etc/apt/sources.list
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+apt update
+apt install docker-ce
+service docker start
+```
+
+Well, now you could start deploying your containers (which you may or may not need on a cleaner. lol). I personally would plan to put a monitoring tool like Netdata on it (may use too much system ressources tho), a control panel like Portainer (it's just fancy but probably won't make sense unless you admin different docker networks and a bunch of container), and my beloved reverse-proxy with fail2ban, Certbot (trusted) SSL, SSL termination, port 80 redirect to 443 and basicAuth. That ofc will also require you to:
+- Setup a DynDNS in your Router
+- move port 80 of Valetudo to like 8080 or w/e
+- Forward port 80 and 443 on your Router
+- Some knowledge to configure this setup (not too sure if I will go into details in this case)
+
+Changing port of valetudo:
+
+```
+echo "env VAC_WEBPORT=8080" >> /etc/init/valetudo.conf
+service valetudo restart
+```
+
+Note that your web panel is accessible via "http://roborock:8080".
+
+That's it for now, I haven't continued myself further. Please be patient. (I have no clue yet if the system ressources are sufficient)
