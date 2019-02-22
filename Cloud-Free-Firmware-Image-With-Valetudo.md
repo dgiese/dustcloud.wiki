@@ -332,9 +332,7 @@ mv /usr /mnt/data/relocated && ln -s /mnt/data/relocated/usr /usr
 You may want to do an upgrade and have some tools which could be useful, at least for the update process of valetudo itself which I just did yesterday:
 
 ```
-apt upgrade
-apt install locate wget
-updatedb
+apt upgrade; apt install locate wget; updatedb
 ```
 
 ### Changing port of valetudo:
