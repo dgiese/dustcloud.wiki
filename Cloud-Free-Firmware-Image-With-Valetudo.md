@@ -294,8 +294,7 @@ If you're familiar with bash and want to play a bit more around, I can give you 
 Let's start getting an editor you can at least work with:
 
 ```
-apt update
-apt install vim
+apt update && apt install vim
 ```
 
 ### Then let's fix the apt sources:
@@ -310,28 +309,22 @@ deb http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu trusty main" > /etc/
 Let's then clean the apt lists and update again:
 
 ```
-rm -rf /var/lib/apt/lists
-apt update
+rm -rf /var/lib/apt/lists && apt update
 ```
 
 Now looking at "df -h" will most likely release to you that there is almost no storage.
 So making some storage "the dirty way": (in this case I decided to free some space to install docker and try my setup from my dedicated host)
 
 ```
-mkdir -p /mnt/data/relocated/var/cache
-mkdir /mnt/data/relocated/var/lib
+mkdir -p /mnt/data/relocated/var/cache && mkdir /mnt/data/relocated/var/lib
 
-mv /var/cache/apt /mnt/data/relocated/var/cache
-ln -s /mnt/data/relocated/var/cache/apt /var/cache/apt
+mv /var/cache/apt /mnt/data/relocated/var/cache && ln -s /mnt/data/relocated/var/cache/apt /var/cache/apt
 
-mv /var/lib/apt /mnt/data/relocated/var/lib
-ln -s /mnt/data/relocated/var/lib/apt /var/lib/apt
+mv /var/lib/apt /mnt/data/relocated/var/lib && ln -s /mnt/data/relocated/var/lib/apt /var/lib/apt
 
-mv /usr/local/bin/valetudo /mnt/data/valetudo/
-ln -s /mnt/data/valetudo/valetudo /usr/local/bin/valetudo
+mv /usr/local/bin/valetudo /mnt/data/valetudo/ && ln -s /mnt/data/valetudo/valetudo /usr/local/bin/valetudo
 
-mv /usr /mnt/data/relocated
-ln -s /mnt/data/relocated/usr /usr
+mv /usr /mnt/data/relocated && ln -s /mnt/data/relocated/usr /usr
 ```
 
 ### Upgrading
@@ -347,8 +340,7 @@ updatedb
 ### Changing port of valetudo:
 
 ```
-echo "env VAC_WEBPORT=8080" >> /etc/init/valetudo.conf
-service valetudo restart
+echo "env VAC_WEBPORT=8080" >> /etc/init/valetudo.conf && service valetudo restart
 ```
 
 Note that your web panel is accessible via "http://roborock:8080".
