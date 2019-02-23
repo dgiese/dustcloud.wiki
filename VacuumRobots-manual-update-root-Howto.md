@@ -52,6 +52,7 @@ Fedora: `sudo dnf install ccrypt git wget unzip`
 1. Download the firmware image and language data:
    * Find the latest `.pkg` link from here: <https://github.com/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware>
    * You need to select the correct model (Gen1/Gen2)!
+   * You will need a soundfile. Start with english: wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg
 1. Copy your public SSH key to the working directory: `cp ~/.ssh/id_rsa.pub .`
    * if you don't have SSH keys yet, refer to [this guide](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) to create them.
 1. Run the image builder: `sudo ./dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh -f v11_001228.pkg -k id_rsa.pub`
