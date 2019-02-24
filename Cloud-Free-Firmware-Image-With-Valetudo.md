@@ -82,7 +82,7 @@ If you choose to create the keys in another location, remember your chosen locat
        
 9. Download the latest firmware (e.g. v001730)
 
-       wget https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001720.pkg
+       wget https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001730.pkg
 
 10. Download sound package
 
