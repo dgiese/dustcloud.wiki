@@ -47,7 +47,7 @@ If you choose to create the keys in another location, remember your chosen locat
        
 5. Download dummycloud from https://github.com/dgiese/dustcloud/releases
 
-       wget https://github ...
+       wget https://github.com/dgiese/dustcloud/releases/download/0.1/dummycloud_0.1.zip
        unzip -a dummycloud*.zip
        popd
        
