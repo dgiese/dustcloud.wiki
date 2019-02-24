@@ -80,9 +80,9 @@ If you choose to create the keys in another location, remember your chosen locat
        mkdir firmware
        pushd firmware
        
-9. Download the latest firmware (e.g. v001712)
+9. Download the latest firmware (e.g. v001730)
 
-       wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001792.pkg
+       wget https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001720.pkg
 
 10. Download sound package
 
