@@ -1,7 +1,7 @@
 ## Suggested firmware versions
 
 * **Gen1:** v11_003514 or newer
-* **Gen2:** v11_001702 or newer (latest tested: v11_001712)
+* **Gen2:** v11_001702 or newer (latest tested: v11_001730)
 
 ## Intro
 
