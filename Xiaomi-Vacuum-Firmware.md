@@ -54,6 +54,8 @@ Example:
 
 https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001712.pkg
 
+**Note: **Some firmwares are not available from all servers, for example v11_001730.pkg is only available from the awsbj0 server.
+
 | WARNING: New Untested Firmware could potentially remove root and break some open source tools |
 | --- |
 
