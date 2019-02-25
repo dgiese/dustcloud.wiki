@@ -7,7 +7,8 @@ For some firmware versions it is possible to download them from Xiaomi's CDN dir
 * https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/
 
 ### File name convention
-v11_00XXXX.pkg 
+v11_00XXXX.pkg (for all Gen1 firmware and for Gen2 firmware older than January 2019)  
+v11_00XXXX.fullos.pkg (for Gen2 firmware newer than January 2019)  
 
 A higher number for XXXX does not mean a newer firmware. It seams that there are multiple branches of firmware, sometimes depending on region, some times also dependent on features. 
 
@@ -78,8 +79,8 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | 3.3.9_001633 | v11_001633.pkg |
 | 3.3.9_001702 | v11_001702.pkg |
 | 3.3.9_001712 | v11_001712.pkg |
-| 3.3.9_001720 | v11_001720.pkg |
-| 3.3.9_001730 | v11_001730.pkg |
+| 3.3.9_001720 | v11_001720.fullos.pkg |
+| 3.3.9_001730 | v11_001730.fullos.pkg |
 
 # Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
