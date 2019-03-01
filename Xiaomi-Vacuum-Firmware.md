@@ -98,3 +98,13 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | 3.3.9_001712 | EU | 2019-01-03 | bugfixes | ? | yes |
 | 3.3.9_001720 | EU | 2019-01-24 | bugfixes | ? | yes |
 | 3.3.9_001730 | EU | 2019-02-01 | bugfixes | ? | yes |
+
+# Downloading firmware by Mi Home app
+
+Prerequisites: your robot must be rooted and paired with the Mi Home app.
+
+1. [[Disable updates|VacuumRobots-disableUpdates]]
+2. Start a firmware upgrade with the Mi Home app
+3. Wait until the robot reports that the firmware update failed
+4. Copy the downloaded firmware from the robot: `scp -i mykeyfile root@rockrobo:/mnt/data/.temp/Update.pkg v11_00XXXX.pkg`
+5. [[Re-enable updates|VacuumRobots-disableUpdates]]
