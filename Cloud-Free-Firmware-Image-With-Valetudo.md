@@ -1,7 +1,7 @@
 ## Suggested firmware versions
 
 * **Gen1:** v11_003514 or newer
-* **Gen2:** v11_001702 or newer (latest tested: v11_001730)
+* **Gen2:** v11_001702 or newer (latest tested: v11_001792)
 
 ## Intro
 
@@ -80,9 +80,9 @@ If you choose to create the keys in another location, remember your chosen locat
        mkdir firmware
        pushd firmware
        
-9. Download the latest firmware (e.g. v001730)
+9. Download the latest firmware (e.g. v001792)
 
-       wget https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001730.pkg
+       wget https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/original/v11_001792.pkg
 
 10. Download sound package
 
