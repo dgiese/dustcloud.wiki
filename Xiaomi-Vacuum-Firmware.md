@@ -83,6 +83,7 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | 3.3.9_001712 | v11_001712.pkg |
 | 3.3.9_001720 | v11_001720.fullos.pkg |
 | 3.3.9_001730 | v11_001730.fullos.pkg |
+| 3.3.9_001810 | v11_001810.fullos.pkg |
 
 # Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
@@ -101,6 +102,7 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | 3.3.9_001712 | EU | 2019-01-03 | bugfixes | ? | yes |
 | 3.3.9_001720 | EU | 2019-01-24 | bugfixes | ? | yes |
 | 3.3.9_001730 | EU | 2019-02-01 | bugfixes | ? | yes |
+| 3.3.9_001810 | EU | 2019-0?-?? | bugfixes | ? | yes |
 
 # Downloading firmware by Mi Home app
 
