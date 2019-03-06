@@ -42,7 +42,7 @@ A higher number for XXXX does not mean a newer firmware. It seams that there are
 `https://cdn.awsde0.fds.api.mi-img.com/updpkg/[package name]`  
 Example:
 
-https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003416.pkg
+https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003468.fullos.pkg
 
 #### Gen2
 `https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/[package name]`
