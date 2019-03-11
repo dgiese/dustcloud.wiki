@@ -46,10 +46,8 @@ https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003468.fullos.pkg
 
 #### Gen2
 `https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/[package name]`
-
-or
-
 `https://cdn.awsde0.fds.api.mi-img.com/rubys/updpkg/[package name]`
+`https://cdn.cnbj2.fds.api.mi-img.com/rubys/updpkg/[package name]`
 
 Example:
 
@@ -83,6 +81,7 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | 3.3.9_001712 | v11_001712.pkg |
 | 3.3.9_001720 | v11_001720.fullos.pkg |
 | 3.3.9_001730 | v11_001730.fullos.pkg |
+| 3.3.9_001748 | v11_001748.fullos.pkg |
 | 3.3.9_001810 | v11_001810.fullos.pkg |
 
 # Official rolled out versions
@@ -98,11 +97,12 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | FW Version Number | Region (EU,US,Mainland,...)| Date | New feature? | Remarks | rootable? |
 | --- | --- | --- | --- | --- | --- |
 | 3.3.0_001702 | US | 2018-11-30 | bugfixes | virtual wall works, rrlogd encrypted | yes |
+| 3.3.9_001810 | EU | 2018-12-03 | bugfixes | ? | yes |
 | 3.3.9_001702 | EU | 2018-12-24 | bugfixes | ? | yes |
 | 3.3.9_001712 | EU | 2019-01-03 | bugfixes | ? | yes |
 | 3.3.9_001720 | EU | 2019-01-24 | bugfixes | ? | yes |
 | 3.3.9_001730 | EU | 2019-02-01 | bugfixes | ? | yes |
-| 3.3.9_001810 | EU | 2019-0?-?? | bugfixes | ? | yes |
+| 3.3.9_001748 | EU | 2019-02-26 | bugfixes | ? | yes |
 
 # Downloading firmware by Mi Home app
 
