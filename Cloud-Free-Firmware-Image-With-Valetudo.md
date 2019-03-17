@@ -90,7 +90,6 @@ If you choose to create the keys in another location, remember your chosen locat
 
 `https://cdn.awsbj0.fds.api.mi-img.com/updpkg/[package name]
 https://cdn.awsde0.fds.api.mi-img.com/updpkg/[package name]
-
 Example: https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003468.fullos.pkg`
 
 **Gen2**
@@ -99,7 +98,6 @@ Example: https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003468.fullos.pkg`
 https://cdn.cnbj2.fds.api.mi-img.com/rubys/updpkg/[package name]
 https://cdn.cnbj0.fds.api.mi-img.com/rubys/updpkg/[package name]
 https://cdn.awsde0.fds.api.mi-img.com/rubys/updpkg/[package name]
-
 Example: https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001720.fullos.pkg`
 
 10. Download sound package
