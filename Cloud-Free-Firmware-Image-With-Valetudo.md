@@ -1,7 +1,7 @@
 ## Suggested firmware versions
 
 * **Gen1:** v11_003468
-* **Gen2:** v11_001738
+* **Gen2:** v11_001748
 
 ## Intro
 
@@ -98,7 +98,7 @@ Example: https://cdn.awsbj0.fds.api.mi-img.com/updpkg/v11_003468.fullos.pkg`
 https://cdn.cnbj2.fds.api.mi-img.com/rubys/updpkg/[package name]
 https://cdn.cnbj0.fds.api.mi-img.com/rubys/updpkg/[package name]
 https://cdn.awsde0.fds.api.mi-img.com/rubys/updpkg/[package name]
-Example: https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001720.fullos.pkg`
+Example: https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001748.fullos.pkg`
 
 10. Download sound package
 
