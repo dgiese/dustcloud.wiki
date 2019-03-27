@@ -4,7 +4,7 @@ But you do not need to host the dustcloud on a public IP. You can just use any p
 
 Example: my_cloudserver_ip = "130.83.47.181"  # this is a Server of the TU Darmstadt, content does not matter
 
-point your vacuum via /ets/hosts to your my_cloudserver_ip
+point your vacuum via /etc/hosts to your my_cloudserver_ip
 
 **/etc/hosts**
 ```
