@@ -8,6 +8,8 @@
 You will want to use a Linux based system. It doesn't matter if it is your base OS on your PC/Laptop, a VM on your PC, a Server or any other device like a Raspi. Chose the Distro you like (I'm more the Debian guy).
 Make sure it has access to your LAN/Internet. It does NOT NEED WIFI!
 
+WSL (Windows Subsystem for Linux) is not supported since it can't mount ext4 partitions for the time being.
+
 ## Bulding the firmware
 
 ### Install required dependencides
