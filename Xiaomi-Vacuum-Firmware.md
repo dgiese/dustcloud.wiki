@@ -2,9 +2,7 @@
 | --- |
 
 For some firmware versions it is possible to download them from Xiaomi's CDN directly. The availability of firmware files is dependent of server location and region. Mirrored copies of the firmwares can be found here:
-* https://dustcloud.seemoo.de/public/temp
-* https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen1/
-* https://dustcloud.seemoo.de/public/xiaomi.vacuum.gen2/
+* https://dustbuilder.xvm.mit.edu/pkg/
 
 ### File name convention
 v11_00XXXX.pkg (for all Gen1 firmware and for Gen2 firmware older than January 2019)  
