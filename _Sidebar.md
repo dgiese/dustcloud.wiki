@@ -14,6 +14,8 @@
    * [FAQ](/dgiese/dustcloud/wiki/VacuumRobots-FAQ)
 * Lumi Aqara Camera (experimental)
    * [Rooting](/dgiese/dustcloud/wiki/Lumi-Aqara-Camera-root)
+* Lumi Aqara Gateway (new Version, without Homekit)
+   * [Rooting](/dgiese/dustcloud/wiki/Lumi-Aqara-Gateway-Root)
 * [Documentation](/dgiese/dustcloud-documentation)
 * Dustcloud
    * Installation
