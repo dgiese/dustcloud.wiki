@@ -59,6 +59,8 @@ If you choose to create the keys in another location, remember your chosen locat
        mkdir deployment
        pushd deployment
        wget https://github.com/Hypfer/Valetudo/raw/master/deployment/valetudo.conf
+       wget https://github.com/Hypfer/Valetudo/raw/master/deployment/etc/hosts
+       wget https://github.com/Hypfer/Valetudo/raw/master/deployment/etc/rc.local
        popd
        popd
 
