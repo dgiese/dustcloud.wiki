@@ -48,23 +48,12 @@ If you choose to create the keys in another location, remember your chosen locat
        
        git clone https://github.com/dgiese/dustcloud.git
        
-4. Create a directory for dummycloud
-
-       mkdir dummycloud
-       pushd dummycloud
-       
-5. Download dummycloud from https://github.com/dgiese/dustcloud/releases
-
-       wget https://github.com/dgiese/dustcloud/releases/download/0.1/dummycloud_0.1.zip
-       unzip -a dummycloud*.zip
-       popd
-       
-6. Create a valetudo directory
+3. Create a valetudo directory
 
        mkdir valetudo
        pushd valetudo
       
-7. Download the latest valetudo binary from https://github.com/Hypfer/Valetudo/releases
+4. Download the latest valetudo binary from https://github.com/Hypfer/Valetudo/releases
 
        wget https://github ...
        mkdir deployment
@@ -73,22 +62,22 @@ If you choose to create the keys in another location, remember your chosen locat
        popd
        popd
 
-8. Create rrlogd-patcher directory
+5. Create rrlogd-patcher directory
 
        mkdir rrlogd-patcher
        pushd rrlogd-patcher
        
-9. Download the latest `patcher.py`
+6. Download the latest `patcher.py`
 
        wget https://raw.githubusercontent.com/JohnRev/rrlogd-patcher/master/patcher.py
        popd
 
-8. Create firmware directory
+7. Create firmware directory
 
        mkdir firmware
        pushd firmware
        
-9. Download the latest firmware (e.g. v001792)
+8. Download the latest firmware (e.g. v001792)
 
        wget URL
 
@@ -108,20 +97,10 @@ https://cdn.cnbj0.fds.api.mi-img.com/rubys/updpkg/[package name]
 https://cdn.awsde0.fds.api.mi-img.com/rubys/updpkg/[package name]
 Example: https://cdn.cnbj2.fds.api.mi-img.com/rubys/updpkg/v11_001748.fullos.pkg`
 
-10. Download sound package
-
-        wget https://github.com/dgiese/dustcloud/raw/master/devices/xiaomi.vacuum/original-soundpackages/encrypted/english.pkg
-        popd
-
 If you followed the above commands, your `rockrobo` directory structure should now look like this:
 ```
 tree -L 2 rockrobo/
 rockrobo/
-├── dummycloud
-│   ├── doc
-│   ├── dummycloud
-│   ├── dummycloud_0.1.zip
-│   └── README.md
 ├── dustcloud
 │   ├── cloudprotocol.pdf
 │   ├── devices
@@ -134,7 +113,6 @@ rockrobo/
 │   ├── presentations
 │   └── README.md
 ├── firmware
-│   ├── english.pkg
 │   └── v11_001712.pkg
 ├── rrlogd-patcher
 │   └── patcher.py
@@ -156,7 +134,6 @@ sudo ../dustcloud/devices/xiaomi.vacuum/firmwarebuilder/imagebuilder.sh \
      --firmware=../firmware/v11_001712.pkg \
      --soundfile=../firmware/english.pkg \
      --public-key=$HOME/.ssh/id_ed25519.pub \
-     --dummycloud-path=../dummycloud \
      --valetudo-path=../valetudo \
      --disable-firmware-updates \
      --ntpserver=fritz.box \
