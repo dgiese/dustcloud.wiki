@@ -22,6 +22,7 @@ You should make sure that the following packages are installed in your system:
 * sed
 * dos2unix
 * git
+* python3-venv
 
 ### Prerequisites
 
