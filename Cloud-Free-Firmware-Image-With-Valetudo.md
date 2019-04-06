@@ -21,6 +21,7 @@ You should make sure that the following packages are installed in your system:
 * ccrypt
 * sed
 * dos2unix
+* git
 
 ### Prerequisites
 
