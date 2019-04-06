@@ -1,3 +1,7 @@
+**This was moved to the valetudo wiki**
+
+[https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions](https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions)
+
 ## Suggested firmware versions
 
 * **Gen1:** v11_003468
