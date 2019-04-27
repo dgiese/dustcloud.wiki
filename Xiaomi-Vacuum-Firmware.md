@@ -81,6 +81,7 @@ Reportedly rootable and downgradeble Firmware versions (Community submitted use 
 | 3.3.9_001720 | v11_001720.fullos.pkg |
 | 3.3.9_001730 | v11_001730.fullos.pkg |
 | 3.3.9_001748 | v11_001748.fullos.pkg |
+| 3.3.9_001768 | v11_001768.fullos.pkg |
 | 3.3.9_001810 | v11_001810.fullos.pkg |
 
 # Official rolled out versions
