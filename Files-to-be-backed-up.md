@@ -1,7 +1,7 @@
 These information should be backed up for later use and in case something goes wrong:  
 /mnt/default/device.conf  
 /mnt/default/vinda  
-/mnt/default/rockrobo.conf (if existing)  
+/mnt/default/rockrobo.conf (if existing) or /mnt/default/roborock.conf
 /run/shm/sn  
   
 run: killall player; uart_test -g  
