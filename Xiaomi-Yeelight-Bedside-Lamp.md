@@ -7,7 +7,6 @@ Acquired by reverse engineering app -> device communication and inspecting firmw
 Some methods have duplicates in the list. Probably they act differently and accept different argument lengths.
 
 ### miIO.info
-
 Request:
 ```json
 {
@@ -115,21 +114,18 @@ Response:
 ### miIO.config
 ### miIO.disable_local_restore
 ### miIO.wifi_assoc_state
-### miIO.info
-### miIO.stop_cf
-### miIO.adjust_color
-### miIO.set_ps
-### miIO.set_hsv
-### miIO.adjust_ct
+Request:
+```json
+{"id": 451, "method": "miIO.wifi_assoc_state", "params": []}
+```
+
+Response:
+```json
+{"result":{"state":"CONNECTING","auth_fail_count":0,"conn_succes_count":1,"conn_fail_count":0,"dhcp_fail_count":0},"id":451}
+```
 ### miIO.set_test
+Response hangs
 ### miIO.set_xy
-### miIO.set_name
-### miIO.set_music
-### miIO.cron_del
-### miIO.toggle
-### miIO.start_cf
-### miIO.set_rgb
-### miIO.adjust_bright
 ### get_aging_status
 Request:
 ```json
@@ -139,18 +135,50 @@ Response:
 ```json
 {"result":[0, 5, 1],"id":451}
 ```
-### miIO.set_scene
-### miIO.set_power
-### miIO.miio_test_exit
-### miIO.cron_get
-### miIO.set_bright
-### miIO.set_adjust
-### miIO.set_ct_abx
-### miIO.get_ps
-### miIO.cron_add
-### miIO.miio_test
-### miIO.set_default
-### miIO.get_prop
+
+### miio_test
+### miio_test_exit
+Response hangs
+### set_ps
+### get_ps
+Request:
+```json
+{"id": 451, "method": "get_ps", "params": ["1"]}
+```
+Response:
+```json
+{"result":[""],"id":451}
+```
+
+## Yeelight
+### stop_cf
+### adjust_color
+### set_hsv
+### adjust_ct
+### set_name
+### set_music
+### cron_del
+### toggle
+### start_cf
+### set_rgb
+### adjust_bright
+### set_scene
+### set_power
+### cron_get
+Request:
+```json
+{"id": 451, "method": "cron_get", "params": [0]}
+```
+Response:
+```json
+{"result":[],"id":451}
+```
+### set_bright
+### set_adjust
+### set_ct_abx
+### cron_add
+### set_default
+### get_prop
 
 ## Bluetooth
 ### miIO.bleEvtRuleAdd
