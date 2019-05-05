@@ -124,7 +124,7 @@ Response:
 {"result":{"state":"CONNECTING","auth_fail_count":0,"conn_succes_count":1,"conn_fail_count":0,"dhcp_fail_count":0},"id":451}
 ```
 ### miIO.set_test
-Response hangs
+This can brick your device
 ### miIO.set_xy
 ### get_aging_status
 Request:
@@ -137,8 +137,9 @@ Response:
 ```
 
 ### miio_test
+This can brick your device
 ### miio_test_exit
-Response hangs
+This can brick your device
 ### set_ps
 ### get_ps
 Request:
