@@ -1,6 +1,12 @@
-**This was moved to the valetudo wiki**
+# New Installation guide:
+
+**The Build and Installation Guide was moved to the Valetudo Wiki**
 
 [https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions](https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions)
+
+# Old installation guide:
+
+** This manual may not work anymore!
 
 ## Suggested firmware versions
 
