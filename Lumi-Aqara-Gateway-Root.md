@@ -14,3 +14,23 @@
 7. redo 2-5
 8. Set the root password by using the command "passwd". You have again only a few seconds time until the watchdog kicks in.
 9. You should be able to SSH to the gateway
+
+10. A hackish way to snoop messages
+
+- create `/lumi/app/miio/hack.sh` with the following content:
+```sh
+strace -f -v -s1024 -yy -e trace=recv -p `pgrep -f 'miio_client -l 0 -d /lumi/conf'` 2>&1 \
+  | stdbuf -o0 sed -nr 's/^.+<TCP:\[127\.0\.0\.1:54322->.+]>, "(.+)", .+$/\1/p' | stdbuf -o0 sed -r 's/\}\{/}\n{/g;s/\\"/"/g'
+```
+
+- To forward to YOUR-HOST YOUR-PORT run on the gateway
+```sh
+sh /lumi/app/miio/hack.sh | while read s; do echo "$s" | nc YOUR-HOST YOUR-PORT ; done
+```
+
+- To pull messages run on your host
+```sh
+ssh root@hub sh /lumi/app/miio/hack.sh
+```
+
+Enjoy!
