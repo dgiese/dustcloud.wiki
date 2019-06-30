@@ -15,7 +15,24 @@
 8. Set the root password by using the command "passwd". You have again only a few seconds time until the watchdog kicks in.
 9. You should be able to SSH to the gateway
 
-10. A hackish way to snoop messages
+10. Secure SSH
+
+- on your host
+```sh
+ssh-keygen -t rsa -f ~/.ssh/mihome
+ssh-copy-id -i ~/.ssh/mihome gateway
+```
+- on gateway
+```sh
+chown -R root:root /home/root
+chmod 755 /home/root
+# disable password logins
+vi /etc/default/dropbear # edit so that DROPBEAR_EXTRA_ARGS="-m -s -g"
+passwd -d root # expire root password
+reboot
+```
+
+11. A hackish way to snoop messages
 
 - create `/lumi/app/miio/hack.sh` with the following content:
 ```sh
@@ -30,7 +47,7 @@ sh /lumi/app/miio/hack.sh | while read s; do echo "$s" | nc YOUR-HOST YOUR-PORT 
 
 - To pull messages run on your host
 ```sh
-ssh root@hub sh /lumi/app/miio/hack.sh
+ssh root@gateway sh /lumi/app/miio/hack.sh
 ```
 
 Enjoy!
