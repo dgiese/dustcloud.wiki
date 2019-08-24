@@ -61,28 +61,33 @@ https://cdn.awsbj0.fds.api.mi-img.com/rubys/updpkg/v11_001720.fullos.pkg
 Reportedly rootable and downgradeble Firmware versions (Community submitted use at your own risk)
 
 ### Gen1
-| FW Version Number | FW Package name |
-| --- | --- |
-| 3.3.9_003194 | v11_003194.pkg |
-| 3.3.9_003132 | v11_003132.pkg |
-| 3.3.9_003452 | v11_003452.pkg |
-| 3.3.9_003468 | v11_003468.fullos.pkg |
-| 3.3.9_003600 | v11_003600.pkg |
+| FW Version Number | FW Package name | rootable? |
+| --- | --- | --- |
+| 3.3.9_003194 | v11_003194.pkg | yes |
+| 3.3.9_003132 | v11_003132.pkg | yes |
+| 3.3.9_003452 | v11_003452.pkg | yes |
+| 3.3.9_003468 | v11_003468.fullos.pkg | yes |
+| 3.3.9_003600 | v11_003600.pkg | yes |
 
 
 ### Gen2
-| FW Version Number | FW Package name |
-| --- | --- |
-| 3.3.9_001228 | v11_001228.pkg |
-| 3.3.9_001518 | v11_001518.pkg |
-| 3.3.9_001633 | v11_001633.pkg |
-| 3.3.9_001702 | v11_001702.pkg |
-| 3.3.9_001712 | v11_001712.pkg |
-| 3.3.9_001720 | v11_001720.fullos.pkg |
-| 3.3.9_001730 | v11_001730.fullos.pkg |
-| 3.3.9_001748 | v11_001748.fullos.pkg |
-| 3.3.9_001768 | v11_001768.fullos.pkg |
-| 3.3.9_001810 | v11_001810.fullos.pkg |
+| FW Version Number | FW Package name | rootable?
+| --- | --- | --- |
+| 3.3.9_001228 | v11_001228.pkg | yes |
+| 3.3.9_001518 | v11_001518.pkg | yes |
+| 3.3.9_001633 | v11_001633.pkg | yes |
+| 3.3.9_001702 | v11_001702.pkg | yes |
+| 3.3.9_001712 | v11_001712.pkg | yes |
+| 3.3.9_001718 (unavailable) | v11_001718.fullos.pkg | yes |
+| 3.3.9_001720 | v11_001720.fullos.pkg | yes |
+| 3.3.9_001730 (unavailable) | v11_001730.fullos.pkg | yes |
+| 3.3.9_001748 | v11_001748.fullos.pkg | yes |
+| 3.3.9_001756 (unavailable) | v11_001756.fullos.pkg | yes |
+| 3.3.9_001768 | v11_001768.fullos.pkg | yes |
+| 3.3.9_001782 | v11_001782.fullos.pkg | yes |
+| 3.3.9_001810 (unavailable) | v11_001810.fullos.pkg | yes |
+| 3.3.9_001818 | v11_001818.fullos.pkg | yes |
+| 3.3.9_001856 | v11_001856.fullos.pkg | yes |
 
 # Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
