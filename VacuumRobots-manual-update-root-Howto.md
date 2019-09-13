@@ -1,5 +1,5 @@
 ## Hint:
-There is a automatic tool for flashing. See flasher.py in the [firmwarebuilder release](https://github.com/dgiese/dustcloud/releases/download/0.1/firmwarebuilder_0.1.zip).  
+There is a automatic tool for flashing. See flasher.py in the [firmwarebuilder release](https://github.com/dgiese/dustcloud/releases/download/0.3/firmwarebuilder_0.3.zip).  
 Details can be found in the [PR#47](https://github.com/dgiese/dustcloud/pull/47)
 
 ## Warning:
