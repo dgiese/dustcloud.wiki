@@ -47,8 +47,8 @@ These instructions were tested on Ubuntu 14.04 and 17.10 and Debian 9 and Fedora
 Ubuntu: `sudo apt-get install ccrypt git wget unzip`  
 Fedora: `sudo dnf install ccrypt git wget unzip` 
 1. Create a working directory: `mkdir dc && cd dc`
-1. Download the dustcloud firmwarebuilder: `wget https://github.com/dgiese/dustcloud/releases/download/0.1/firmwarebuilder_0.1.zip`
-   * Unzip the file `unzip firmwarebuilder_0.1.zip`
+1. Download the dustcloud firmwarebuilder: `wget https://github.com/dgiese/dustcloud/releases/download/0.3/firmwarebuilder_0.3.zip`
+   * Unzip the file `unzip firmwarebuilder_0.3.zip`
 1. Download the firmware image and language data:
    * Find the latest `.pkg` link from here: <https://github.com/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Firmware>
    * You need to select the correct model (Gen1/Gen2)!
