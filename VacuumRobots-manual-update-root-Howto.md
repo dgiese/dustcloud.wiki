@@ -44,8 +44,8 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 These instructions were tested on Ubuntu 14.04 and 17.10 and Debian 9 and Fedora 27.
 #### Create the firmware image
 1. Install the required packages:  
-Ubuntu: `sudo apt-get install ccrypt git wget unzip`  
-Fedora: `sudo dnf install ccrypt git wget unzip` 
+Ubuntu: `sudo apt-get install ccrypt git wget unzip dos2unix`  
+Fedora: `sudo dnf install ccrypt git wget unzip dos2unix` 
 1. Create a working directory: `mkdir dc && cd dc`
 1. Download the dustcloud firmwarebuilder: `wget https://github.com/dgiese/dustcloud/releases/download/0.3/firmwarebuilder_0.3.zip`
    * Unzip the file `unzip firmwarebuilder_0.3.zip`
