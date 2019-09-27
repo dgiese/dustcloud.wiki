@@ -14,7 +14,7 @@ See [Preparations on the Vacuum Robots](https://github.com/dgiese/dustcloud/wiki
 We assume that we want to install dustcloud to /opt and that it should not run as root.
 
 `apt install git`  
-`git clone https://github.com/dgiese/dustcloud.git`  
+`git clone --depth=1 https://github.com/dgiese/dustcloud.git`  
 `mv dustcloud/dustcloud /opt/`  
 `apt install apache2 mysql-server php7.0-zip composer libapache2-mod-php7.0 php7.0-mysql python3-pip virtualenv python3-mysql python3-cryptography python3-pil php7.0-curl`  
 `cp sysconfigs/apache2/conf/dustcloud.conf /etc/apache2/conf-enabled/`  
