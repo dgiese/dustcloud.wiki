@@ -108,7 +108,7 @@ Please report here the version that your Mi Home App is reporting as the latest 
 | 3.3.9_001720 | EU | 2019-01-24 | bugfixes | ? | yes |
 | 3.3.9_001730 | EU | 2019-02-01 | bugfixes | ? | yes |
 | 3.3.9_001748 | EU | 2019-02-26 | bugfixes | ? | yes |
-
+| 3.3.9_001886 | EU | 2019-11-16 | unknown| ? | unknown|
 # Downloading firmware by Mi Home app
 
 Prerequisites: your robot must be rooted and paired with the Mi Home app.
