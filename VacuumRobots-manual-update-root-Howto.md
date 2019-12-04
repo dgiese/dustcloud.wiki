@@ -15,7 +15,8 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 		* english.pkg is obsolete now, all new firmwares contain the new english soundfiles  
 		* to enable english by default, you need to convert your vacuum from CCC to CE (see [here](https://github.com/dgiese/dustcloud/wiki/Vacuum-Robots-CCC-to-CE-conversion))
 	* image builder needs to be as root (need to mount image)
-		* if you use Windows: you need to run it in a Linux VM, Windows WSL and MacOS does not work
+		* if you use Windows: you need to run it in either Docker container or Linux VM, Windows WSL and MacOS does not work.
+		* when using Docker make sure to pass --privileged flag, like this: `docker run -it --privileged ubuntu`.
 1. Install local webserver and place created image (located in /output) into htdocs
 	* do not change filename, it must have the format v11_xxxxxx.pkg
 	* You may use also the integrated Python3-HTTP-Server
