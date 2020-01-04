@@ -24,7 +24,7 @@ cd /opt/dustcloud/www
 composer install
 cp /opt/dustcloud/config.sample.ini /opt/dustcloud/config.ini
 cat /opt/dustcloud/setup.sql | mysql -p
-cat /opt/dustcloud/dustcloud.sql | dustcloud -D dustcloud -p
+cat /opt/dustcloud/dustcloud.sql | mysql dustcloud -D dustcloud -p
 chown www-data:www-data /opt/dustcloud/www/cache
 pip3 install python-miio    
 ```
