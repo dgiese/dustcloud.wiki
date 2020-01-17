@@ -1,12 +1,13 @@
-# New Installation guide:
-
 **The Build and Installation Guide was moved to the Valetudo Wiki**
 
 [https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions](https://github.com/Hypfer/Valetudo/wiki/Installation-Instructions)
 
-# Old installation guide:
+---
 
-** This manual may not work anymore!
+<details>
+<summary>
+Old installation guide, may not work anymore, kept for historical purposes
+</summary>
 
 ## Suggested firmware versions
 
@@ -353,3 +354,4 @@ echo "env VAC_WEBPORT=8080" >> /etc/init/valetudo.conf && service valetudo resta
 Note that your web panel is accessible via "http://roborock:8080".
 
 That's it for now, I haven't continued myself further. Please be patient.
+</details>
