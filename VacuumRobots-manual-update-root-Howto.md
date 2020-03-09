@@ -42,7 +42,7 @@ Do not flash Gen2 firmware to Gen1, and vice versa!
 
 ## Instructions on Linux
 
-These instructions were tested on Ubuntu 14.04 and 17.10, Debian 9, and Fedora 27.
+These instructions were tested on Ubuntu 14.04 and 17.10, Debian 9, and Fedora 27.  Ubuntu 18.04 verified to work on 7 March 2020. 
 
 ### Create the firmware image
 
