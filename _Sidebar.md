@@ -4,7 +4,7 @@
     * [Statistic collection](/dgiese/dustcloud/wiki/Statistic-collection)
 * Vacuum Robots
    * [Download Firmware](/dgiese/dustcloud/wiki/Xiaomi-Official-Vacuum-Firmware)
-   * [Build cloud-free firmware image with Valetuo](/dgiese/dustcloud/wiki/Cloud-Free-Firmware-Image-With-Valetudo)
+   * [Build cloud-free firmware image with Valetudo](/dgiese/dustcloud/wiki/Cloud-Free-Firmware-Image-With-Valetudo)
    * [Factory Reset](/dgiese/dustcloud/wiki/Xiaomi-Vacuum-Robots-Factory-Reset)
    * [Disable Update](/dgiese/dustcloud/wiki/VacuumRobots-disableUpdates)
    * [Manual update / root](/dgiese/dustcloud/wiki/VacuumRobots-manual-update-root-Howto)
