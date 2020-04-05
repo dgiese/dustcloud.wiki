@@ -55,46 +55,56 @@ Tested Firmware
 Reportedly rootable and downgradeble Firmware versions (Community submitted use at your own risk)
 
 Gen1
-FW Version Number	FW Package name	rootable?
-3.3.9_003194	v11_003194.pkg	yes
-3.3.9_003132	v11_003132.pkg	yes
-3.3.9_003452	v11_003452.pkg	yes
-3.3.9_003468	v11_003468.fullos.pkg	yes
-3.3.9_003600	v11_003600.pkg	yes
+FW Version Number | FW Package name       | rootable?
+------------------|-----------------------|-----------
+3.3.9_003194      | v11_003194.pkg        | yes
+3.3.9_003132      | v11_003132.pkg        | yes
+3.3.9_003452      | v11_003452.pkg        | yes
+3.3.9_003468      | v11_003468.fullos.pkg | yes
+3.3.9_003600      | v11_003600.pkg        | yes
+
 Gen2
-FW Version Number	FW Package name	rootable?
-3.3.9_001228	v11_001228.pkg	yes
-3.3.9_001518	v11_001518.pkg	yes
-3.3.9_001633	v11_001633.pkg	yes
-3.3.9_001702	v11_001702.pkg	yes
-3.3.9_001712	v11_001712.pkg	yes
-3.3.9_001718 (unavailable)	v11_001718.fullos.pkg	yes
-3.3.9_001720	v11_001720.fullos.pkg	yes
-3.3.9_001730 (unavailable)	v11_001730.fullos.pkg	yes
-3.3.9_001748	v11_001748.fullos.pkg	yes
-3.3.9_001756 (unavailable)	v11_001756.fullos.pkg	yes
-3.3.9_001768	v11_001768.fullos.pkg	yes
-3.3.9_001782	v11_001782.fullos.pkg	yes
-3.3.9_001810 (unavailable)	v11_001810.fullos.pkg	yes
-3.3.9_001818	v11_001818.fullos.pkg	yes
-3.3.9_001856	v11_001856.fullos.pkg	yes
+FW Version Number          | FW Package name       | rootable?
+---------------------------|-----------------------|-----------
+3.3.9_001228               | v11_001228.pkg        |  yes
+3.3.9_001518               | v11_001518.pkg        |  yes
+3.3.9_001633               | v11_001633.pkg        |  yes
+3.3.9_001702               | v11_001702.pkg        |  yes
+3.3.9_001712               | v11_001712.pkg        |  yes
+3.3.9_001718 (unavailable) | v11_001718.fullos.pkg |  yes
+3.3.9_001720               | v11_001720.fullos.pkg |  yes
+3.3.9_001730 (unavailable) | v11_001730.fullos.pkg |  yes
+3.3.9_001748               | v11_001748.fullos.pkg |  yes
+3.3.9_001756 (unavailable) | v11_001756.fullos.pkg |  yes
+3.3.9_001768               | v11_001768.fullos.pkg |  yes
+3.3.9_001782               | v11_001782.fullos.pkg |  yes
+3.3.9_001810 (unavailable) | v11_001810.fullos.pkg |  yes
+3.3.9_001818               | v11_001818.fullos.pkg |  yes
+3.3.9_001856               | v11_001856.fullos.pkg |  yes
+
 Official rolled out versions
 Please report here the version that your Mi Home App is reporting as the latest version.
 
 Gen1
-FW Version Number	Region (EU,US,Mainland,...)	Date	New feature?	rootable?
-3.3.9_003452	EU,US(Asia)	2018-11-30	bugfixes	yes
-3.3.9_003468	EU,US(Asia)	2019-02-20	bugfixes	yes
+FW Version Number | Region (EU,US,Mainland,...) | Date       | New feature? | rootable?
+------------------|-----------------------------|------------|--------------|-----------
+3.3.9_003452      | EU,US(Asia)                 | 2018-11-30 | bugfixes     | yes
+3.3.9_003468      | EU,US(Asia)                 | 2019-02-20 | bugfixes     | yes
+
 Gen2
-FW Version Number	Region (EU,US,Mainland,...)	Date	New feature?	Remarks	rootable?
-3.3.0_001702	US	2018-11-30	bugfixes	virtual wall works, rrlogd encrypted	yes
-3.3.9_001810	EU	2018-12-03	bugfixes	?	yes
-3.3.9_001702	EU	2018-12-24	bugfixes	?	yes
-3.3.9_001712	EU	2019-01-03	bugfixes	?	yes
-3.3.9_001720	EU	2019-01-24	bugfixes	?	yes
-3.3.9_001730	EU	2019-02-01	bugfixes	?	yes
-3.3.9_001748	EU	2019-02-26	bugfixes	?	yes
-3.3.9_001886	EU	2019-11-16	unknown	?	yes
+FW Version Number | Region (EU,US,Mainland,...) | Date       | New feature? | rootable?
+------------------|-----------------------------|------------|--------------|-----------
+3.3.0_001702      | US                          | 2018-11-30 | bugfixes     |   yes
+3.3.9_001810      | EU                          | 2018-12-03 | bugfixes     |   yes
+3.3.9_001702      | EU                          | 2018-12-24 | bugfixes     |   yes
+3.3.9_001712      | EU                          | 2019-01-03 | bugfixes     |   yes
+3.3.9_001720      | EU                          | 2019-01-24 | bugfixes     |   yes
+3.3.9_001730      | EU                          | 2019-02-01 | bugfixes     |   yes
+3.3.9_001748      | EU                          | 2019-02-26 | bugfixes     |   yes
+3.3.9_001886      | EU                          | 2019-11-16 | unknown      |   yes
+
+Remarks on 3.3.0_001702: virtual wall works, rrlogd encrypted
+
 Downloading firmware by Mi Home app
 Prerequisites: your robot must be rooted and paired with the Mi Home app.
 
