@@ -126,7 +126,7 @@ This assumes we are still in the working directory from the building step:
 1. Install `python-miio` for communicating with the vacuum:
 
    ```sh
-   pip install python-miio
+   pip install -Iv python-miio==0.4.8
    ```
 
 1. Now press the wifi button on your vacuum and join the wifi created by it ('roborock-vacuum-s5_XXXXXXXX' or similar).
