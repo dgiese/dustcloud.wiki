@@ -102,6 +102,7 @@ FW Version Number | Region (EU,US,Mainland,...) | Date       | New feature? | ro
 3.3.9_001730      | EU                          | 2019-02-01 | bugfixes     |   yes
 3.3.9_001748      | EU                          | 2019-02-26 | bugfixes     |   yes
 3.3.9_001886      | EU                          | 2019-11-16 | unknown      |   yes
+3.5.7_002008      | EU                          | 2019-12-05 | unknown      |   no
 
 Remarks on 3.3.0_001702: virtual wall works, rrlogd encrypted
 
