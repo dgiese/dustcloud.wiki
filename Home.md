@@ -10,7 +10,7 @@ Yes. The devices transfer its connected SSID, the gateway's MAC address and the 
 In addition to that your smartphone transfers its exact position while pairing/provisioning the device with the cloud. The cloud stores that position with the devices dataset.
 ### Is Dustcloud meant to be a full replacement of the cloud?
 No, while it can replace technically the cloud, it is not meant to be a full featured control software for your device. With Dustcloud we give developers of open source smart home software (like FHEM, home assistant, etc) the tools to understand how the devices work, so they can develop the proper plugins/interfaces.
-We do not have resources to support many devices functionally. Reverse Engineering is already hard and time consuming enought ;)
+We do not have resources to support many devices functionally. Reverse Engineering is already hard and time consuming enough ;)
 ### Is it safe to download customized firmware images elsewhere?
 We do not recommend to download and install unknown firmware images, even if it appears to be convenient. Keep in mind that your device is very powerful and has potential access to private data. Our recommended way is to create your firmware yourself. There you have control what changes are made and can make sure that no unwanted "features" are hidden in the image.
 For all images known to us we provide the MD5 checksum of the encrypted and unencrypted image in the "firmwareversions.xlsx" file.
