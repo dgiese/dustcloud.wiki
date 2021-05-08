@@ -101,8 +101,8 @@ Remarks on 3.3.0_001702: virtual wall works, rrlogd encrypted
 ## Downloading firmware by Mi Home app
 Prerequisites: your robot must be rooted and paired with the Mi Home app.
 
-## Disable updates
+1. Disable updates
 1. Start a firmware upgrade with the Mi Home app
 1. Wait until the robot reports that the firmware update failed
-1. Copy the downloaded firmware from the robot: scp -i mykeyfile root@rockrobo:/mnt/data/.temp/Update.pkg v11_00XXXX.pkg
+1. Copy the downloaded firmware from the robot: `scp -i mykeyfile root@rockrobo:/mnt/data/.temp/Update.pkg v11_00XXXX.pkg`
 1. Re-enable updates
