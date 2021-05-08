@@ -7,8 +7,8 @@ For some firmware versions it is possible to download them from Xiaomi's CDN dir
 https://dustbuilder.xvm.mit.edu/pkg/
 
 ## File name convention
-v11_00XXXX.pkg (for all Gen1 firmware and for Gen2 firmware older than January 2019)
-v11_00XXXX.fullos.pkg (for Gen2 firmware newer than January 2019)
+* `v11_00XXXX.pkg` (for all Gen1 firmware and for Gen2 firmware older than January 2019)
+* `v11_00XXXX.fullos.pkg` (for Gen2 firmware newer than January 2019)
 
 A higher number for XXXX does not mean a newer firmware. It seams that there are multiple branches of firmware, sometimes depending on region, some times also dependent on features.
 
@@ -102,7 +102,7 @@ Remarks on 3.3.0_001702: virtual wall works, rrlogd encrypted
 Prerequisites: your robot must be rooted and paired with the Mi Home app.
 
 ## Disable updates
-Start a firmware upgrade with the Mi Home app
-Wait until the robot reports that the firmware update failed
-Copy the downloaded firmware from the robot: scp -i mykeyfile root@rockrobo:/mnt/data/.temp/Update.pkg v11_00XXXX.pkg
-Re-enable updates
+1. Start a firmware upgrade with the Mi Home app
+1. Wait until the robot reports that the firmware update failed
+1. Copy the downloaded firmware from the robot: scp -i mykeyfile root@rockrobo:/mnt/data/.temp/Update.pkg v11_00XXXX.pkg
+1. Re-enable updates
