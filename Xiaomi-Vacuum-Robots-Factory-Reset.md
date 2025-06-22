@@ -3,6 +3,8 @@ Factory Reset restores the original Firmware from the Recovery partition. Vacuum
 ## Gen1
 Hold Home Button and press WiFi-reset button, continue holding the home button until reset notification is played.
 
+Modell: SDJQR01RR - While the device is powered on, press the system reset button while holding down the home button until you hear the voice prompt say “Restoring to Initial Version.” (maybe in chinese/cantonese)
+
 ## Gen2
 1. Open top cover to find Reset Key.
 2. Press the Charge/Docking Button and keep holding it.
